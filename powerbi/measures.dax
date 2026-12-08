@@ -1,0 +1,58 @@
+// Measures for the semantic model built on the gold tables.
+// Create them on the fact_bookings table (Home > New measure), one at a time.
+//
+// Relationships (all single direction, many-to-one):
+//   fact_bookings[booking_date] -> dim_date[date]
+//   fact_bookings[client_id]    -> dim_client[client_id]
+//   fact_bookings[talent_id]    -> dim_talent[talent_id]
+// Mark dim_date as the date table.
+
+Bookings = COUNTROWS ( fact_bookings )
+
+Completed Bookings =
+CALCULATE ( [Bookings], fact_bookings[status] = "completed" )
+
+Cancelled Bookings =
+CALCULATE ( [Bookings], fact_bookings[status] = "cancelled" )
+
+Cancellation Rate =
+DIVIDE ( [Cancelled Bookings], [Bookings] )
+
+Gross Value = SUM ( fact_bookings[gross_value] )
+
+Refunds = SUM ( fact_bookings[refund_amount] )
+
+Net Value = SUM ( fact_bookings[net_value] )
+
+Platform Fee = SUM ( fact_bookings[platform_fee] )
+
+Refund Rate =
+DIVIDE ( [Refunds], [Gross Value] )
+
+Avg Booking Value =
+AVERAGE ( fact_bookings[quoted_amount] )
+
+Net Value Last Month =
+CALCULATE ( [Net Value], DATEADD ( dim_date[date], -1, MONTH ) )
+
+Net Value MoM % =
+DIVIDE ( [Net Value] - [Net Value Last Month], [Net Value Last Month] )
+
+Active Clients =
+DISTINCTCOUNT ( fact_bookings[client_id] )
+
+Repeat Client Rate =
+DIVIDE (
+    CALCULATE ( DISTINCTCOUNT ( fact_bookings[client_id] ), dim_client[is_repeat_client] = TRUE () ),
+    [Active Clients]
+)
+
+Held In Escrow =
+CALCULATE (
+    [Gross Value],
+    fact_bookings[status] IN { "confirmed", "completed" },
+    ISBLANK ( fact_bookings[escrow_released_date] )
+)
+
+Avg Days Booked Ahead =
+AVERAGE ( fact_bookings[days_booked_ahead] )
