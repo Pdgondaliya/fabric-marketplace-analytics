@@ -1,40 +1,78 @@
-# Marketplace Analytics: Medallion Pipeline & Power BI
+# Marketplace Analytics on Microsoft Fabric
 
-An end-to-end analytics project for a talent booking marketplace, where clients book singers, DJs, anchors and other artists for events. Clients pay online, and the money is held in escrow until the event is done.
+A Microsoft Fabric analytics project for a talent booking marketplace, where clients book singers, DJs, anchors and other artists for events. Clients pay online, and the money is held in escrow until the event is done.
 
-I build the backend of this kind of product every day (Laravel + MySQL). This project is the other side of it: taking messy booking and payment exports, cleaning them through a bronze → silver → gold pipeline, and turning them into a Power BI report a business team can use.
-
-![Power BI overview page](docs/screenshots/report_overview.png)
-
-## At a glance
-
-- **Pipeline:** bronze → silver → gold (medallion) in SQL with DuckDB, runs on any PC in about 2 seconds
-- **Data quality:** 8,172 raw booking rows → 172 duplicates removed → 50 bad rows set aside in a rejected table (not silently dropped) → 0 unparsed dates
-- **Model:** star schema (1 fact table, 3 dimensions) with 17 DAX measures
-- **Report:** 4 pages covering overview, categories & cities, talents, and payments & refunds
-- **Built for Microsoft Fabric:** the same pipeline is written as PySpark notebooks with a Data Factory pipeline design, ready to import into a Fabric workspace
+I build the backend of this kind of product every day (Laravel + MySQL). This project is the analytics side of it: raw booking and payment exports go through a medallion Lakehouse (bronze → silver → gold), are orchestrated by a Data Factory pipeline, and end in a Power BI semantic model and report.
 
 ## Architecture
 
 ```mermaid
 flowchart LR
-    A[Raw CSV exports] --> B[Bronze<br/>loaded as-is, all text]
-    B --> C[Silver<br/>typed, cleaned, deduplicated]
-    C --> D[Gold<br/>star schema]
-    D --> E[Power BI semantic model<br/>17 DAX measures]
-    E --> F[4-page report]
-    C -. bad rows .-> R[silver_rejected_bookings]
+    subgraph Fabric workspace
+        P[Data Factory pipeline<br/>pl_marketplace_daily]
+        subgraph OneLake
+            L[(Lakehouse<br/>marketplace_lh)]
+        end
+        N1[01_bronze_ingest]
+        N2[02_silver_clean]
+        N3[03_gold_model]
+        S[SQL analytics endpoint]
+        M[Semantic model<br/>17 DAX measures]
+        R[Power BI report]
+    end
+    G[Raw CSV exports] -->|Copy data| L
+    P --> N1 --> N2 --> N3
+    N1 & N2 & N3 <--> L
+    L --> S
+    L --> M --> R
 ```
+
+## Fabric items
+
+| Item | Name | Purpose |
+|---|---|---|
+| Lakehouse | `marketplace_lh` | Holds raw files (`Files/raw`) and all bronze, silver and gold Delta tables |
+| Notebook | `01_bronze_ingest` | Loads the raw CSVs into Delta tables as-is |
+| Notebook | `02_silver_clean` | Fixes types, parses dates, removes duplicates, sets bad rows aside |
+| Notebook | `03_gold_model` | Builds the star schema and a daily revenue table |
+| Data pipeline | `pl_marketplace_daily` | Copies the raw files in, then runs the three notebooks in order on a daily schedule |
+| SQL analytics endpoint | `marketplace_lh` | T-SQL queries over the gold tables ([sql/analysis_queries.sql](sql/analysis_queries.sql)) |
+| Semantic model | `MarketplaceAnalytics` | Star schema with 17 DAX measures |
+| Report | `MarketplaceAnalytics` | 4 pages: overview, categories & cities, talents, payments |
+
+## Lakehouse layers
 
 | Layer | What happens | Tables |
 |---|---|---|
-| Bronze | Raw CSV loaded as-is, everything as text, plus source file and load time | `bronze_clients`, `bronze_talents`, `bronze_bookings`, `bronze_payments` |
-| Silver | Types fixed, duplicates removed, two date formats parsed, statuses cleaned, bad rows set aside | `silver_*`, `silver_rejected_bookings` |
-| Gold | Star schema with payments rolled up per booking: gross, refunds, net value, platform fee, escrow release | `fact_bookings`, `dim_client`, `dim_talent`, `dim_date`, `gold_daily_revenue` |
+| Bronze | Raw CSV loaded as-is, every column as text, plus source file and load time. A bad value in the source can never break the load. | `bronze_clients`, `bronze_talents`, `bronze_bookings`, `bronze_payments` |
+| Silver | Types fixed, two date formats parsed, statuses cleaned, duplicates removed, invalid rows moved aside | `silver_*`, `silver_rejected_bookings` |
+| Gold | Star schema. Payments are rolled up per booking into gross value, refunds, net value, platform fee and escrow release date. | `fact_bookings`, `dim_client`, `dim_talent`, `dim_date`, `gold_daily_revenue` |
 
-## The data
+## Notebooks
 
-`data_generator/generate_data.py` creates 5,000 clients, 400 talents, 8,000 bookings and about 7,700 payments covering 2024–2025. No real customer data is used anywhere.
+**[01_bronze_ingest](notebooks/01_bronze_ingest.ipynb)**
+Reads each file from `Files/raw` with `inferSchema` off, so every column stays a string. Adds `_source_file` from `_metadata.file_path` and an `_ingested_at` timestamp, then saves each one as a Delta table with `saveAsTable`.
+
+**[02_silver_clean](notebooks/02_silver_clean.ipynb)**
+- `parse_ts()` checks the shape of each value with a regex and parses either `yyyy-MM-dd HH:mm:ss` or `dd/MM/yyyy HH:mm`, so mixed formats end up as one clean timestamp.
+- Statuses are trimmed and lower-cased (`COMPLETED`, ` Refunded ` → `completed`, `refunded`).
+- `dropDuplicates` keeps one row per business key.
+- Bookings with a zero or negative amount go to `silver_rejected_bookings` instead of being deleted, so they can be reviewed.
+- Finishes with checks: no null timestamps, and only the expected status values.
+
+**[03_gold_model](notebooks/03_gold_model.ipynb)**
+- Rolls payments up per booking. Failed payment attempts are counted but not added to the value, and refunds are subtracted to get net value. A 15% platform fee is calculated on net value.
+- `dim_client` gets first booking date, total bookings and an `is_repeat_client` flag.
+- `dim_date` is generated with `sequence()` to cover every booking and event date, with year, month, quarter, weekend and wedding-season flags.
+- `gold_daily_revenue` is a small pre-aggregated table for quick SQL checks.
+
+## Data pipeline
+
+`pl_marketplace_daily`: a ForEach over the four file names runs a **Copy data** activity (HTTP source → Lakehouse `Files/raw`), then the three **Notebook** activities run in order, each on success of the previous one. Schedule: daily, 06:00 IST. The full setup is in [pipeline/pipeline_setup.md](pipeline/pipeline_setup.md).
+
+## Data
+
+`data_generator/generate_data.py` creates 5,000 clients, 400 talents, 8,000 bookings and about 7,700 payments covering 2024–2025. No real customer data is used.
 
 It's built to behave like a real marketplace:
 - a small group of popular talents gets most of the bookings
@@ -42,40 +80,45 @@ It's built to behave like a real marketplace:
 - November to February (wedding season) is busier and more expensive
 - around 12% of bookings are cancelled, with full or half refunds
 - some payments fail first and succeed on a retry
-- completed bookings get an escrow release date a few days after the event
 
-The raw files are messy on purpose, because real exports usually are:
+The raw files are deliberately messy, because real exports are:
 
-| Problem in raw data | How silver handles it |
+| Problem in raw data | Silver rule |
 |---|---|
-| Timestamps in `yyyy-MM-dd HH:mm:ss` and `dd/MM/yyyy HH:mm` | both parsed into one timestamp |
+| Timestamps in two formats | both parsed into one timestamp |
 | Statuses like `COMPLETED` or ` Refunded ` | trimmed and lower-cased |
-| Duplicate booking rows from the export | one row kept per `booking_id` |
-| Negative amounts from an old bug | moved to `silver_rejected_bookings` for review |
+| Duplicate booking rows | one row per `booking_id` |
+| Negative amounts from an old bug | moved to `silver_rejected_bookings` |
 | Clients without a city | set to `Unknown` |
 
-## Power BI
+With the sample data, these rules turn 8,172 raw booking rows into 8,000 unique bookings, set 50 invalid ones aside, and leave 0 unparsed timestamps.
 
-`powerbi/MarketplaceAnalytics.pbip` is a Power BI Project, so the model and report are plain text files and easy to review in git.
+## Semantic model & report
 
-**Model:** `fact_bookings` joined to `dim_date`, `dim_client` and `dim_talent` (many-to-one, single direction). Auto date/time is off, and time logic goes through `dim_date`.
+Star schema: `fact_bookings` joined to `dim_date`, `dim_client` and `dim_talent` (many-to-one, single direction). Auto date/time is off, and time logic goes through `dim_date`.
 
-**Measures (DAX):** Bookings, Completed / Cancelled Bookings, Cancellation Rate, Gross Value, Refunds, Refund Rate, Net Value, Platform Fee, Net Value Last Month, Net Value MoM %, Avg Booking Value, Active Clients, Repeat Client Rate, Held In Escrow, Avg Days Booked Ahead, Failed Payment Attempts. The full list is in [powerbi/measures.dax](powerbi/measures.dax).
+**DAX measures:** Bookings, Completed / Cancelled Bookings, Cancellation Rate, Gross Value, Refunds, Refund Rate, Net Value, Platform Fee, Net Value Last Month, Net Value MoM %, Avg Booking Value, Active Clients, Repeat Client Rate, Held In Escrow, Avg Days Booked Ahead, Failed Payment Attempts. See [powerbi/measures.dax](powerbi/measures.dax).
 
-**Report pages:**
-- **Overview:** net value, platform fee, bookings, cancellation rate, repeat client rate, monthly trend, value by category, with year and category filters
-- **Categories & Cities:** value by city, cancellation rate by category, and a category summary table
-- **Talents:** top talents by net value, average booking value by category, and bookings by event type
-- **Payments & Refunds:** refunds, refund rate, money still held in escrow, failed payments, refunds by month, and value by payment method
+The model and report are saved as a Power BI Project (`powerbi/MarketplaceAnalytics.pbip`, TMDL + PBIR), so every measure and visual can be reviewed in git.
+
+![Power BI report – overview page](docs/screenshots/report_overview.png)
 
 A few things the report shows:
 - Net value grows steadily over 2024–2025 as more talents join, and peaks in November 2025 at the start of wedding season.
 - Live bands bring the most value (₹6.8 crore) from 931 bookings, while dancers are booked twice as often (1,966) but bring in less than half of that.
 - About 56% of clients who booked came back for another booking.
 
-## Run it
+## Deploy on Microsoft Fabric
 
-**1. Pipeline (free, any PC)**
+1. Create a workspace on a Fabric capacity (F2 is enough) and a Lakehouse named `marketplace_lh`.
+2. Workspace → **Import → Notebook** → upload the three files from `notebooks/` and attach each to `marketplace_lh`.
+3. Build `pl_marketplace_daily` as described in [pipeline/pipeline_setup.md](pipeline/pipeline_setup.md) and run it.
+4. From the Lakehouse, create a semantic model with `fact_bookings`, `dim_client`, `dim_talent` and `dim_date`, then add the relationships and measures from [powerbi/measures.dax](powerbi/measures.dax).
+5. Run the queries in [sql/analysis_queries.sql](sql/analysis_queries.sql) on the SQL analytics endpoint.
+
+## Local testing
+
+`local/run_pipeline.py` runs the same bronze/silver/gold rules with DuckDB, which is handy for checking logic changes quickly without a capacity. The Power BI project reads its gold output.
 
 ```bash
 python -m venv .venv
@@ -84,40 +127,27 @@ pip install -r local/requirements.txt
 python local/run_pipeline.py
 ```
 
-It prints row counts per layer, the data quality checks and the headline numbers:
-
-```
-  raw booking rows 8172, after dedupe 8000, rejected 50
-  unparsed timestamps: bookings 0, payments 0
-  gross value   INR    256,632,400
-  net value     INR    228,564,450
-  cancellation rate 12.6%   repeat client rate 56.2%
-```
-
-**2. Report:** open `powerbi/MarketplaceAnalytics.pbip` in Power BI Desktop (free). If your folder isn't `G:\projects\fabric-marketplace-analytics`, change the `GoldFolder` parameter under **Transform data → Edit parameters** to your `lakehouse\gold\csv\` path, then click **Refresh**.
-
-**3. Microsoft Fabric (optional):** import the three notebooks from `notebooks/` into a Fabric workspace with a Lakehouse called `marketplace_lh`, and build the pipeline described in [pipeline/pipeline_setup.md](pipeline/pipeline_setup.md). The SQL in [sql/analysis_queries.sql](sql/analysis_queries.sql) is written for the Fabric SQL analytics endpoint.
+To open the report locally, open `powerbi/MarketplaceAnalytics.pbip` in Power BI Desktop. Set the `GoldFolder` parameter (**Transform data → Edit parameters**) to your `lakehouse\gold\csv\` path, then click **Refresh**.
 
 ## Repo layout
 
 ```
-data_generator/   script that creates the raw CSV files
-data/raw/         generated CSVs
-local/            the pipeline in DuckDB SQL (runs locally)
-notebooks/        the same pipeline as PySpark notebooks for Microsoft Fabric
-pipeline/         Data Factory pipeline design for Fabric
-sql/              analysis queries (T-SQL)
+notebooks/        Fabric notebooks: 01 bronze, 02 silver, 03 gold (PySpark)
+pipeline/         Data Factory pipeline design
+sql/              T-SQL for the SQL analytics endpoint
 powerbi/          Power BI project: semantic model, measures and report
+data_generator/   script that creates the raw CSV files
+data/raw/         generated CSVs (the pipeline's Copy activity reads these)
+local/            DuckDB version for local testing
 docs/screenshots/ report screenshots
 ```
 
-## What I'd add next
+## Next steps
 
-- Incremental loads using a watermark on `created_at` instead of a full rebuild every run
-- Loading straight from a MySQL database instead of CSV exports
-- A data quality gate that fails the run when rejected rows go over a set limit
-- Deploying the notebooks and pipeline on a Microsoft Fabric capacity
+- Incremental loads using a watermark on `created_at` instead of a full overwrite
+- Loading straight from MySQL through a Fabric connection instead of CSV exports
+- A data quality gate that fails the pipeline when rejected rows go over a set limit
 
 ## Tech
 
-Python · SQL · DuckDB · PySpark · Power BI · DAX · Power Query (M) · Microsoft Fabric notebooks (PySpark) · Git
+Microsoft Fabric (Lakehouse, OneLake, Data Factory, Notebooks, SQL analytics endpoint) · PySpark · Delta Lake · T-SQL · Power BI · DAX · Power Query (M) · Python · DuckDB
