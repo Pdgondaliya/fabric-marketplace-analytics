@@ -1,0 +1,28 @@
+table security_user_city
+	isHidden
+	lineageTag: ae8e2e14-c68c-4adf-9af0-e40f84650e6c
+
+	column user_email
+		dataType: string
+		isHidden
+		lineageTag: 64b6a335-9f40-4997-92b7-b99e780a334b
+		summarizeBy: none
+		sourceColumn: user_email
+
+	column city
+		dataType: string
+		isHidden
+		lineageTag: 0e336580-d417-4b9c-81dc-aedab95540ba
+		summarizeBy: none
+		sourceColumn: city
+
+	partition security_user_city = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(GoldFolder & "security_user_city.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"user_email", type text}, {"city", type text}}, "en-US")
+				in
+				    Typed
+

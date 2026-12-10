@@ -59,13 +59,27 @@ table dim_date
 		summarizeBy: none
 		sourceColumn: is_wedding_season
 
+	column inr_to_usd
+		dataType: double
+		formatString: 0.000000
+		lineageTag: b106dd89-7839-4919-9232-9d2f33668363
+		summarizeBy: none
+		sourceColumn: inr_to_usd
+
+	column inr_to_eur
+		dataType: double
+		formatString: 0.000000
+		lineageTag: 8b044258-1d67-4ec0-b1ef-2a0fd8cfbbf2
+		summarizeBy: none
+		sourceColumn: inr_to_eur
+
 	partition dim_date = m
 		mode: import
 		source =
 				let
 				    Source = Csv.Document(File.Contents(GoldFolder & "dim_date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
 				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
-				    Typed = Table.TransformColumnTypes(Promoted, {{"date", type date}, {"year", Int64.Type}, {"month_no", Int64.Type}, {"month", type text}, {"year_month", type text}, {"quarter", type text}, {"weekday", type text}, {"is_weekend", type logical}, {"is_wedding_season", type logical}}, "en-US")
+				    Typed = Table.TransformColumnTypes(Promoted, {{"date", type date}, {"year", Int64.Type}, {"month_no", Int64.Type}, {"month", type text}, {"year_month", type text}, {"quarter", type text}, {"weekday", type text}, {"is_weekend", type logical}, {"is_wedding_season", type logical}, {"inr_to_usd", type number}, {"inr_to_eur", type number}}, "en-US")
 				in
 				    Typed
 

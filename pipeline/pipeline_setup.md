@@ -15,7 +15,7 @@ On the pipeline canvas (click empty space) → **Parameters**:
 
 | Name | Type | Default |
 |---|---|---|
-| `files` | Array | `["clients.csv","talents.csv","bookings.csv","payments.csv"]` |
+| `files` | Array | `["clients.csv","talents.csv","bookings.csv","payments.csv","security_user_city.csv"]` |
 
 ## 2. ForEach + Copy data
 

@@ -78,6 +78,14 @@ table fact_bookings
 		formatString: #,0
 		lineageTag: d9c5d68b-54c2-4882-a977-3c1e71507082
 
+	measure 'Net Value (USD)' = SUMX ( fact_bookings, fact_bookings[net_value] * RELATED ( dim_date[inr_to_usd] ) )
+		formatString: \$#,0
+		lineageTag: e4d2c3ce-493a-46c2-aa46-5a3a393605e2
+
+	measure 'Net Value (EUR)' = SUMX ( fact_bookings, fact_bookings[net_value] * RELATED ( dim_date[inr_to_eur] ) )
+		formatString: €#,0
+		lineageTag: 19c7caeb-c8f9-4d5f-b101-8de790268975
+
 	column booking_id
 		dataType: string
 		lineageTag: 933dc9d1-916c-4596-87e8-8ab26b4b505f

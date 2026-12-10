@@ -56,3 +56,18 @@ CALCULATE (
 
 Avg Days Booked Ahead =
 AVERAGE ( fact_bookings[days_booked_ahead] )
+
+-- Currency conversion: each booking uses the exchange rate of its booking date
+-- (rates come from the Frankfurter API, weekends take the last working day's rate)
+
+Net Value (USD) =
+SUMX ( fact_bookings, fact_bookings[net_value] * RELATED ( dim_date[inr_to_usd] ) )
+
+Net Value (EUR) =
+SUMX ( fact_bookings, fact_bookings[net_value] * RELATED ( dim_date[inr_to_eur] ) )
+
+-- Row-level security (role "City Manager", filter on dim_client):
+-- [city] IN CALCULATETABLE (
+--     VALUES ( security_user_city[city] ),
+--     security_user_city[user_email] = USERPRINCIPALNAME ()
+-- )

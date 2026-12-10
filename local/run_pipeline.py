@@ -59,7 +59,9 @@ CREATE MACRO parse_ts(s) AS
 
 def bronze():
     print("Bronze: raw files loaded as text")
-    for name in ["clients", "talents", "bookings", "payments"]:
+    # fx_rates.csv is a snapshot of the exchange-rate API (data_generator/fetch_fx_rates.py);
+    # the Fabric notebook calls the API live instead
+    for name in ["clients", "talents", "bookings", "payments", "fx_rates", "security_user_city"]:
         save("bronze", f"bronze_{name}", f"""
             SELECT *, filename AS _source_file, now() AS _ingested_at
             FROM read_csv('{p(RAW, name + '.csv')}', header = true, all_varchar = true, filename = true)
@@ -112,6 +114,18 @@ def silver():
             CAST(refund_amount AS INTEGER) AS refund_amount,
             parse_ts(escrow_released_at) AS escrow_released_at
         FROM bronze_payments
+    """)
+    save("silver", "silver_fx_rates", """
+        SELECT DISTINCT ON (rate_date)
+            CAST(rate_date AS DATE) AS rate_date,
+            CAST(inr_to_usd AS DOUBLE) AS inr_to_usd,
+            CAST(inr_to_eur AS DOUBLE) AS inr_to_eur
+        FROM bronze_fx_rates
+        WHERE inr_to_usd IS NOT NULL AND inr_to_eur IS NOT NULL
+    """)
+    save("silver", "silver_security_user_city", """
+        SELECT DISTINCT lower(trim(user_email)) AS user_email, trim(city) AS city
+        FROM bronze_security_user_city
     """)
 
 
@@ -168,6 +182,9 @@ def gold():
                    greatest(max(booking_date), max(event_date)) AS hi
             FROM fact_bookings
         )
+        , days AS (
+            SELECT CAST(d AS DATE) AS d FROM bounds, generate_series(bounds.lo, bounds.hi, INTERVAL 1 DAY) AS t(d)
+        )
         SELECT
             CAST(d AS DATE) AS date,
             year(d) AS year,
@@ -177,9 +194,15 @@ def gold():
             'Q' || quarter(d) AS quarter,
             strftime(d, '%a') AS weekday,
             dayofweek(d) IN (0, 6) AS is_weekend,
-            month(d) IN (11, 12, 1, 2) AS is_wedding_season
-        FROM bounds, generate_series(bounds.lo, bounds.hi, INTERVAL 1 DAY) AS t(d)
+            month(d) IN (11, 12, 1, 2) AS is_wedding_season,
+            -- rates exist only for working days: take the last known rate on or before the day
+            fx.inr_to_usd,
+            fx.inr_to_eur
+        FROM days
+        ASOF LEFT JOIN silver_fx_rates fx ON days.d >= fx.rate_date
+        ORDER BY date
     """, csv=True)
+    save("gold", "security_user_city", "SELECT * FROM silver_security_user_city ORDER BY user_email, city", csv=True)
     save("gold", "gold_daily_revenue", """
         SELECT
             booking_date,

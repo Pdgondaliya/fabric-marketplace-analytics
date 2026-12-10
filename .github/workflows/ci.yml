@@ -1,0 +1,24 @@
+name: pipeline-ci
+
+# Runs on every push and pull request: builds bronze -> silver -> gold from the
+# sample data and fails the build if any data quality check breaks.
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r local/requirements.txt
+      - name: Run pipeline (bronze, silver, gold)
+        run: python local/run_pipeline.py
+      - name: Data quality checks
+        run: python tests/check_gold.py
