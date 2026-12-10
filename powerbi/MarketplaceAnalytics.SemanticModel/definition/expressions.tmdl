@@ -1,0 +1,5 @@
+expression GoldFolder = "G:\projects\fabric-marketplace-analytics\lakehouse\gold\csv\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: e9a499af-6eec-4bbe-91e5-39af1e71471f
+
+	annotation PBI_ResultType = Text
+

@@ -1,0 +1,61 @@
+table dim_client
+	lineageTag: bed9249b-dc83-416e-afb9-16c298c8f684
+
+	column client_id
+		dataType: string
+		lineageTag: 30a79282-43f9-48c9-b852-6dae4d53fd83
+		summarizeBy: none
+		sourceColumn: client_id
+
+	column full_name
+		dataType: string
+		lineageTag: 5a07a2d9-05ac-4be5-81d4-f32c73271ca2
+		summarizeBy: none
+		sourceColumn: full_name
+
+	column city
+		dataType: string
+		lineageTag: 29fe2622-5c91-446b-8678-8c2a535ea37e
+		summarizeBy: none
+		sourceColumn: city
+
+	column signed_up_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: c09e1bea-2aaf-47ce-b5e5-09c17700b64d
+		summarizeBy: none
+		sourceColumn: signed_up_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column first_booking_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 813fd8a8-8503-4a5d-ac0f-15342be6ef9d
+		summarizeBy: none
+		sourceColumn: first_booking_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column total_bookings
+		dataType: int64
+		lineageTag: 42b8b061-514a-42c6-ba7b-b34d26767615
+		summarizeBy: none
+		sourceColumn: total_bookings
+
+	column is_repeat_client
+		dataType: boolean
+		lineageTag: b63aaad1-524c-444a-8c07-7f01cc0a05f3
+		summarizeBy: none
+		sourceColumn: is_repeat_client
+
+	partition dim_client = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(GoldFolder & "dim_client.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"client_id", type text}, {"full_name", type text}, {"city", type text}, {"signed_up_date", type date}, {"first_booking_date", type date}, {"total_bookings", Int64.Type}, {"is_repeat_client", type logical}}, "en-US")
+				in
+				    Typed
+

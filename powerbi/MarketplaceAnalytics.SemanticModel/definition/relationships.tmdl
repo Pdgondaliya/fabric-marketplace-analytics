@@ -1,0 +1,12 @@
+relationship de42018a-a9bd-47d4-872f-42918f8e2d33
+	fromColumn: fact_bookings.booking_date
+	toColumn: dim_date.date
+
+relationship 6778120f-7ca2-4c1d-a6a3-ce4eaba11d9e
+	fromColumn: fact_bookings.client_id
+	toColumn: dim_client.client_id
+
+relationship 98942f09-e406-468f-9146-96e4c0a9d4d7
+	fromColumn: fact_bookings.talent_id
+	toColumn: dim_talent.talent_id
+

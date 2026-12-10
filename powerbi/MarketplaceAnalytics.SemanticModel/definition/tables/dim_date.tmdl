@@ -1,0 +1,71 @@
+table dim_date
+	lineageTag: 15ffad99-926c-4b55-82df-a300c5a01285
+
+	column date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: d0560add-e458-4b6b-9ea8-3130a58b6f4d
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column year
+		dataType: int64
+		lineageTag: dc26d349-7b40-4ea5-9114-06c621688784
+		summarizeBy: none
+		sourceColumn: year
+
+	column month_no
+		dataType: int64
+		lineageTag: 197a23d0-2ca9-49ec-bd6c-d69ad3e14085
+		summarizeBy: none
+		sourceColumn: month_no
+
+	column month
+		dataType: string
+		lineageTag: 4660fbc6-8d8d-4043-9cb8-43845c01eb79
+		summarizeBy: none
+		sourceColumn: month
+		sortByColumn: month_no
+
+	column year_month
+		dataType: string
+		lineageTag: 56487e12-cce2-42ef-8e68-e7621272ab2f
+		summarizeBy: none
+		sourceColumn: year_month
+
+	column quarter
+		dataType: string
+		lineageTag: e6700e8d-44d4-4c62-8f18-559695feca38
+		summarizeBy: none
+		sourceColumn: quarter
+
+	column weekday
+		dataType: string
+		lineageTag: 78f68d9a-3c2a-4b0a-b84c-e21eb0050e1e
+		summarizeBy: none
+		sourceColumn: weekday
+
+	column is_weekend
+		dataType: boolean
+		lineageTag: 92a34439-3fb7-48d7-8b26-141fd58e7f6b
+		summarizeBy: none
+		sourceColumn: is_weekend
+
+	column is_wedding_season
+		dataType: boolean
+		lineageTag: f5c72ace-3269-48f9-996d-4f278a847689
+		summarizeBy: none
+		sourceColumn: is_wedding_season
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(GoldFolder & "dim_date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"date", type date}, {"year", Int64.Type}, {"month_no", Int64.Type}, {"month", type text}, {"year_month", type text}, {"quarter", type text}, {"weekday", type text}, {"is_weekend", type logical}, {"is_wedding_season", type logical}}, "en-US")
+				in
+				    Typed
+

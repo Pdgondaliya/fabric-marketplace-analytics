@@ -1,0 +1,58 @@
+table dim_talent
+	lineageTag: 5e5237e9-170a-4add-8adc-b8c47158184f
+
+	column talent_id
+		dataType: string
+		lineageTag: ac8e0c27-e0d3-4941-8505-20417d92a91f
+		summarizeBy: none
+		sourceColumn: talent_id
+
+	column full_name
+		dataType: string
+		lineageTag: 7ec86f02-a6eb-4bfe-9a5d-c0a3350659cf
+		summarizeBy: none
+		sourceColumn: full_name
+
+	column category
+		dataType: string
+		lineageTag: bcca5421-68fc-4131-a64f-c95fb8b039f2
+		summarizeBy: none
+		sourceColumn: category
+
+	column city
+		dataType: string
+		lineageTag: 275ddd73-565e-434f-a054-b8574d62d6a0
+		summarizeBy: none
+		sourceColumn: city
+
+	column base_price
+		dataType: int64
+		lineageTag: 8cbc7480-a6af-4446-8b7c-5b6e6d776e17
+		summarizeBy: none
+		sourceColumn: base_price
+
+	column rating
+		dataType: double
+		lineageTag: 49ee8467-dcad-4c4f-9002-e1b52294213f
+		summarizeBy: none
+		sourceColumn: rating
+
+	column joined_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 490646ea-1164-4c1a-9b36-13fd429dda96
+		summarizeBy: none
+		sourceColumn: joined_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition dim_talent = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(GoldFolder & "dim_talent.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"talent_id", type text}, {"full_name", type text}, {"category", type text}, {"city", type text}, {"base_price", Int64.Type}, {"rating", type number}, {"joined_date", type date}}, "en-US")
+				in
+				    Typed
+

@@ -8,3 +8,7 @@ Thumbs.db
 
 # local pipeline output (rebuild with: python local/run_pipeline.py)
 lakehouse/
+
+# Power BI Desktop local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf

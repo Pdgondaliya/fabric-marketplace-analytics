@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "MarketplaceAnalytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "387b15eb-9bbe-446e-857d-28a38f54015f"
+  }
+}

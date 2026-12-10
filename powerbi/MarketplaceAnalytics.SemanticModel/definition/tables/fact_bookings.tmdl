@@ -1,0 +1,207 @@
+table fact_bookings
+	lineageTag: 5a7eba74-e602-4680-8f80-e4268c9626da
+
+	measure Bookings = COUNTROWS ( fact_bookings )
+		formatString: #,0
+		lineageTag: 78306df6-068f-41ab-9efd-c5a3dae9798b
+
+	measure 'Completed Bookings' = CALCULATE ( [Bookings], fact_bookings[status] = "completed" )
+		formatString: #,0
+		lineageTag: 14f31a18-f447-47b1-b513-9a3cbcab8301
+
+	measure 'Cancelled Bookings' = CALCULATE ( [Bookings], fact_bookings[status] = "cancelled" )
+		formatString: #,0
+		lineageTag: ddb604bc-056e-4414-87da-927a7200d5f4
+
+	measure 'Cancellation Rate' = DIVIDE ( [Cancelled Bookings], [Bookings] )
+		formatString: 0.0%
+		lineageTag: 501fc421-b13f-4a8f-9fb6-936b9e4cfdd9
+
+	measure 'Gross Value' = SUM ( fact_bookings[gross_value] )
+		formatString: ₹#,0
+		lineageTag: ca3d477b-71fb-4e43-9b42-1fed4e8f8eb0
+
+	measure Refunds = SUM ( fact_bookings[refund_amount] )
+		formatString: ₹#,0
+		lineageTag: fe7f0d0c-b5b8-4f3e-89aa-1404a68de745
+
+	measure 'Net Value' = SUM ( fact_bookings[net_value] )
+		formatString: ₹#,0
+		lineageTag: 46688534-20f3-465b-b8f3-95a265907728
+
+	measure 'Platform Fee' = SUM ( fact_bookings[platform_fee] )
+		formatString: ₹#,0
+		lineageTag: ff2cad6b-c175-460c-98a6-e57550505344
+
+	measure 'Refund Rate' = DIVIDE ( [Refunds], [Gross Value] )
+		formatString: 0.0%
+		lineageTag: eca6a8e9-bed2-45c1-bacd-2c99b49f70e1
+
+	measure 'Avg Booking Value' = AVERAGE ( fact_bookings[quoted_amount] )
+		formatString: ₹#,0
+		lineageTag: 65abb64d-e624-4d56-b8b9-ad463c312184
+
+	measure 'Net Value Last Month' = CALCULATE ( [Net Value], DATEADD ( dim_date[date], -1, MONTH ) )
+		formatString: ₹#,0
+		lineageTag: c2ead8b6-122d-48f8-988b-d6572184a792
+
+	measure 'Net Value MoM %' = DIVIDE ( [Net Value] - [Net Value Last Month], [Net Value Last Month] )
+		formatString: 0.0%
+		lineageTag: ec1b54e2-f07e-4a1d-9a8b-c9b38e0d7130
+
+	measure 'Active Clients' = DISTINCTCOUNT ( fact_bookings[client_id] )
+		formatString: #,0
+		lineageTag: 7cb0c348-fe53-4959-b762-8c9126868abb
+
+	measure 'Repeat Client Rate' =
+			DIVIDE (
+			    CALCULATE ( DISTINCTCOUNT ( fact_bookings[client_id] ), dim_client[is_repeat_client] = TRUE () ),
+			    [Active Clients]
+			)
+		formatString: 0.0%
+		lineageTag: 8a6f93e6-aad4-41e1-b10d-4a3962dc3304
+
+	measure 'Held In Escrow' =
+			CALCULATE (
+			    [Gross Value],
+			    fact_bookings[status] IN { "confirmed", "completed" },
+			    ISBLANK ( fact_bookings[escrow_released_date] )
+			)
+		formatString: ₹#,0
+		lineageTag: 07d23e67-d264-4b1d-b784-8552921380af
+
+	measure 'Avg Days Booked Ahead' = AVERAGE ( fact_bookings[days_booked_ahead] )
+		formatString: 0.0
+		lineageTag: 5172204e-d9a9-4953-b2f4-115e03070d22
+
+	measure 'Failed Payment Attempts' = SUM ( fact_bookings[failed_payment_attempts] )
+		formatString: #,0
+		lineageTag: d9c5d68b-54c2-4882-a977-3c1e71507082
+
+	column booking_id
+		dataType: string
+		lineageTag: 933dc9d1-916c-4596-87e8-8ab26b4b505f
+		summarizeBy: none
+		sourceColumn: booking_id
+
+	column client_id
+		dataType: string
+		lineageTag: 1a6524e7-3818-438f-964a-4fa8aa0c0ce1
+		summarizeBy: none
+		sourceColumn: client_id
+
+	column talent_id
+		dataType: string
+		lineageTag: e346ac31-d62a-4018-95e3-32518d6b1d11
+		summarizeBy: none
+		sourceColumn: talent_id
+
+	column category
+		dataType: string
+		lineageTag: b921986e-cb29-49be-a81e-57f255951454
+		summarizeBy: none
+		sourceColumn: category
+
+	column city
+		dataType: string
+		lineageTag: 965588d9-08bf-4f1d-a55f-a6a1156af58e
+		summarizeBy: none
+		sourceColumn: city
+
+	column event_type
+		dataType: string
+		lineageTag: 9321d6e2-51a0-4b19-a645-f609c509ba75
+		summarizeBy: none
+		sourceColumn: event_type
+
+	column status
+		dataType: string
+		lineageTag: 05e3bb7c-7dd7-4b2e-a18a-cac40eaa0362
+		summarizeBy: none
+		sourceColumn: status
+
+	column booking_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 5c991ebb-661b-4bf7-b37d-5b78d4370d92
+		summarizeBy: none
+		sourceColumn: booking_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column event_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 406b441d-e1f6-446a-a465-7a1b3767422d
+		summarizeBy: none
+		sourceColumn: event_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column days_booked_ahead
+		dataType: int64
+		lineageTag: 00f67ca9-953e-4878-acf6-0699481deb73
+		summarizeBy: none
+		sourceColumn: days_booked_ahead
+
+	column quoted_amount
+		dataType: int64
+		lineageTag: 27c28640-32f3-4850-a474-f0c803e6442a
+		summarizeBy: none
+		sourceColumn: quoted_amount
+
+	column gross_value
+		dataType: int64
+		lineageTag: 487ef6b3-2751-4ad8-9fdb-69b2ca61147e
+		summarizeBy: none
+		sourceColumn: gross_value
+
+	column refund_amount
+		dataType: int64
+		lineageTag: 022881ea-6ddc-4dd9-8600-8205a850ab2b
+		summarizeBy: none
+		sourceColumn: refund_amount
+
+	column net_value
+		dataType: int64
+		lineageTag: bec5d3d6-0d1d-4686-abf2-b1416390cdd7
+		summarizeBy: none
+		sourceColumn: net_value
+
+	column platform_fee
+		dataType: double
+		lineageTag: 6e246805-a62b-454a-b746-42468bee598a
+		summarizeBy: none
+		sourceColumn: platform_fee
+
+	column failed_payment_attempts
+		dataType: int64
+		lineageTag: 7a871643-e049-4d6c-b97f-2c578c6ea2c6
+		summarizeBy: none
+		sourceColumn: failed_payment_attempts
+
+	column payment_method
+		dataType: string
+		lineageTag: 459347bc-828f-4235-b925-f3e7142beb8a
+		summarizeBy: none
+		sourceColumn: payment_method
+
+	column escrow_released_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: b1f60a67-d58a-476a-965c-5a5008f17e15
+		summarizeBy: none
+		sourceColumn: escrow_released_date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition fact_bookings = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(GoldFolder & "fact_bookings.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"booking_id", type text}, {"client_id", type text}, {"talent_id", type text}, {"category", type text}, {"city", type text}, {"event_type", type text}, {"status", type text}, {"booking_date", type date}, {"event_date", type date}, {"days_booked_ahead", Int64.Type}, {"quoted_amount", Int64.Type}, {"gross_value", Int64.Type}, {"refund_amount", Int64.Type}, {"net_value", Int64.Type}, {"platform_fee", type number}, {"failed_payment_attempts", Int64.Type}, {"payment_method", type text}, {"escrow_released_date", type date}}, "en-US")
+				in
+				    Typed
+
