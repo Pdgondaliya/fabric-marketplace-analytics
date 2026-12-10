@@ -26,7 +26,7 @@ SEED = 42
 START = date(2024, 1, 1)
 END = date(2025, 12, 31)
 
-N_CLIENTS = 1500
+N_CLIENTS = 5000
 N_TALENTS = 400
 N_BOOKINGS = 8000
 
@@ -120,6 +120,8 @@ def main():
     talent_ids = list(talent_info)
     weights = [rng.paretovariate(1.5) for _ in talent_ids]
     client_ids = [c[0] for c in clients]
+    # most clients book once, a few come back again and again
+    client_weights = [rng.paretovariate(2.5) for _ in client_ids]
 
     bookings, payments = [], []
     pay_no = 0
@@ -127,7 +129,7 @@ def main():
         bid = f"B{i:06d}"
         tid = rng.choices(talent_ids, weights=weights)[0]
         cat, city, base, t_joined = talent_info[tid]
-        cid = rng.choice(client_ids)
+        cid = rng.choices(client_ids, weights=client_weights)[0]
 
         created = rand_date(rng, max(START, t_joined), END - timedelta(days=7))
         event = created + timedelta(days=rng.randint(3, 90))

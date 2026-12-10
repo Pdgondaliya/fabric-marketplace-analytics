@@ -1,401 +1,401 @@
 talent_id,full_name,category,city,base_price,rating,joined_at
-T0001,Dhruv Iyer,Stand-up Comedian,Kolkata,56000,4.4,2024-09-20 15:00:52
-T0002,Aarav Mehta,Photographer,Delhi,38700,4.4,2024-10-03 14:54:14
-T0003,Sneha Iyer,Dancer,Jaipur,16700,3.6,2024-02-01 11:47:05
-T0004,Kavya Bose,Magician,Surat,8500,4.4,2025-10-03 16:11:16
-T0005,Dhruv Verma,Photographer,Hyderabad,28700,4.0,2025-08-26 11:02:37
-T0006,Diya Verma,Photographer,Hyderabad,15100,4.2,2025-04-10 09:00:31
-T0007,Tanvi Desai,Dancer,Bengaluru,20300,4.9,2025-06-19 18:10:19
-T0008,Yash Rao,DJ,Mumbai,29300,3.3,2025-04-09 17:07:03
-T0009,Rohan Iyer,Singer,Pune,36200,3.3,2024-01-01 22:18:50
-T0010,Ishaan Reddy,Dancer,Surat,7800,5.0,2024-05-26 17:58:05
-T0011,Priya Reddy,Singer,Pune,39000,4.7,2024-09-11 14:57:06
-T0012,Ananya Singh,Live Band,Surat,103300,4.2,2024-06-26 17:08:43
-T0013,Yash Patel,Live Band,Hyderabad,42800,3.6,2025-07-21 12:36:59
-T0014,Kavya Gupta,Dancer,Hyderabad,17300,3.4,2024-04-08 13:32:59
-T0015,Sneha Nair,Photographer,Pune,37700,4.0,13/03/2025 08:58
-T0016,Arjun Joshi,Magician,Bengaluru,7900,4.8,2025-09-21 16:23:08
-T0017,Aarav Nair,Live Band,Hyderabad,32000,3.9,2024-05-08 20:48:55
-T0018,Krish Iyer,Singer,Mumbai,13500,4.7,2024-10-03 17:06:52
-T0019,Riya Gupta,Stand-up Comedian,Mumbai,53400,4.5,2024-05-04 19:03:44
-T0020,Rohan Verma,Dancer,Jaipur,23400,3.6,2024-05-19 18:19:46
-T0021,Aarav Mehta,Singer,Chennai,39800,3.4,2024-07-24 17:56:07
-T0022,Riya Nair,Anchor,Delhi,12700,3.2,2025-04-30 14:03:59
-T0023,Nisha Verma,Magician,Bengaluru,20800,4.7,2024-08-28 21:39:43
-T0024,Rohan Rao,DJ,Bengaluru,38300,3.2,2025-10-13 19:42:15
-T0025,Krish Joshi,Anchor,Jaipur,21600,3.7,2024-10-23 15:23:42
-T0026,Rohan Shah,Magician,Jaipur,8500,4.7,2025-03-02 12:29:07
-T0027,Tanvi Nair,Singer,Surat,46000,4.4,2024-02-04 08:58:58
-T0028,Kabir Iyer,Dancer,Jaipur,20300,3.2,2024-10-10 16:54:55
-T0029,Rohan Iyer,Photographer,Kolkata,32600,3.5,2024-03-05 18:46:36
-T0030,Meera Reddy,Dancer,Surat,14100,3.3,2025-02-07 15:38:42
-T0031,Diya Joshi,Live Band,Pune,42000,4.9,25/08/2025 17:53
-T0032,Krish Nair,Singer,Bengaluru,56000,3.4,2024-08-25 22:43:30
-T0033,Kabir Gupta,Anchor,Ahmedabad,31300,4.8,2024-04-17 22:24:48
-T0034,Aditya Nair,DJ,Chennai,14100,3.4,2024-09-13 20:23:38
-T0035,Priya Mehta,Singer,Pune,19400,4.5,2024-04-20 18:36:35
-T0036,Kabir Reddy,Live Band,Jaipur,89400,3.6,2024-10-19 21:33:51
-T0037,Krish Sharma,DJ,Mumbai,48100,4.9,2025-10-06 08:51:08
-T0038,Ananya Mehta,Photographer,Chennai,33700,4.8,2025-07-13 18:46:58
-T0039,Riya Iyer,Stand-up Comedian,Ahmedabad,34900,4.7,2025-08-07 13:39:57
-T0040,Aditya Joshi,Dancer,Jaipur,7200,4.3,2025-03-13 09:08:50
-T0041,Nisha Iyer,DJ,Jaipur,17700,3.3,2024-08-24 08:14:52
-T0042,Kabir Verma,Live Band,Pune,76200,4.8,2024-03-10 09:34:36
-T0043,Krish Joshi,Live Band,Chennai,77300,4.2,2024-02-28 15:59:58
-T0044,Ananya Bose,Singer,Pune,10100,3.7,2025-03-07 20:03:08
-T0045,Pooja Bose,Photographer,Ahmedabad,11100,3.3,2025-05-20 17:44:53
-T0046,Tanvi Bose,Singer,Delhi,30700,4.3,2025-03-02 09:56:35
-T0047,Riya Sharma,Dancer,Mumbai,13900,3.3,2024-04-16 18:22:27
-T0048,Ishaan Desai,Anchor,Mumbai,6700,4.6,2024-01-27 17:55:24
-T0049,Priya Gupta,Singer,Jaipur,44200,3.9,2024-02-23 10:27:44
-T0050,Diya Iyer,Dancer,Jaipur,8800,4.8,2024-04-30 11:21:27
-T0051,Sneha Gupta,Anchor,Delhi,13600,3.2,2025-08-25 20:56:51
-T0052,Rohan Nair,Singer,Ahmedabad,9000,3.3,2024-02-28 10:18:02
-T0053,Krish Kapoor,Anchor,Bengaluru,15600,3.9,2025-09-12 09:04:16
-T0054,Yash Iyer,Anchor,Pune,22200,4.0,2024-08-13 20:35:18
-T0055,Riya Patel,Anchor,Surat,23300,4.5,2024-11-22 08:22:57
-T0056,Riya Sharma,Stand-up Comedian,Delhi,46700,4.8,2024-07-27 12:47:35
-T0057,Kavya Patel,Photographer,Mumbai,16300,4.5,28/08/2024 08:31
-T0058,Aditya Shah,Live Band,Hyderabad,102100,4.7,2024-11-03 12:54:39
-T0059,Ishaan Reddy,Singer,Hyderabad,33100,3.3,2025-03-30 10:42:27
-T0060,Tanvi Singh,Live Band,Kolkata,29100,4.9,2024-12-22 22:21:59
-T0061,Ananya Gupta,Live Band,Chennai,131200,4.6,2024-08-09 21:39:27
-T0062,Yash Rao,Singer,Kolkata,15200,4.9,2025-02-01 16:29:27
-T0063,Arjun Mehta,Live Band,Hyderabad,46300,4.5,2025-04-23 22:00:17
-T0064,Pooja Reddy,Live Band,Ahmedabad,36200,3.7,2025-07-09 08:39:17
-T0065,Pooja Kapoor,Live Band,Chennai,127600,3.4,2024-01-13 13:53:16
-T0066,Vivaan Iyer,Stand-up Comedian,Mumbai,70600,3.2,2025-03-26 15:40:54
-T0067,Tanvi Desai,Magician,Chennai,6900,3.7,2024-03-22 13:04:28
-T0068,Kabir Mehta,Live Band,Jaipur,59000,3.6,10/05/2024 21:39
-T0069,Pooja Iyer,DJ,Bengaluru,12500,4.7,2025-06-02 08:35:45
-T0070,Vivaan Joshi,Live Band,Mumbai,58700,4.2,27/12/2024 11:22
-T0071,Ananya Joshi,Stand-up Comedian,Kolkata,24800,3.6,2024-03-20 13:53:52
-T0072,Tanvi Singh,DJ,Surat,37900,3.2,2024-05-26 13:21:26
-T0073,Diya Shah,Photographer,Surat,37800,3.3,2025-09-28 12:59:09
-T0074,Riya Gupta,Singer,Chennai,15000,4.7,2024-08-04 20:47:32
-T0075,Rohan Reddy,Photographer,Hyderabad,21100,3.3,2025-08-19 20:41:05
-T0076,Sneha Desai,Anchor,Kolkata,24500,4.3,2025-08-11 19:07:54
-T0077,Ananya Verma,Singer,Jaipur,47800,4.1,2025-06-21 11:53:36
-T0078,Ananya Gupta,Anchor,Ahmedabad,16800,3.6,2025-01-05 09:44:15
-T0079,Aditya Bose,Magician,Delhi,16900,4.2,2024-12-26 13:41:30
-T0080,Rohan Bose,Stand-up Comedian,Ahmedabad,64900,4.7,2025-08-06 16:15:49
-T0081,Krish Patel,Dancer,Surat,24800,3.8,2024-10-20 14:26:32
-T0082,Krish Reddy,Stand-up Comedian,Bengaluru,36000,3.2,2025-04-09 12:48:35
-T0083,Aarav Gupta,Stand-up Comedian,Bengaluru,23200,4.7,2024-02-04 10:04:08
-T0084,Nisha Sharma,Magician,Pune,18800,3.9,2024-05-10 19:18:07
-T0085,Diya Nair,Photographer,Mumbai,14100,4.5,2024-03-16 22:26:40
-T0086,Pooja Bose,Magician,Jaipur,14500,4.5,17/05/2024 21:59
-T0087,Kavya Reddy,Singer,Chennai,46900,4.4,2025-01-13 13:28:11
-T0088,Ananya Shah,Live Band,Delhi,148800,3.7,2024-08-25 17:33:57
-T0089,Kabir Mehta,Magician,Pune,14300,3.8,2025-01-28 08:52:47
-T0090,Tanvi Iyer,Anchor,Kolkata,20100,4.2,2024-10-11 09:22:18
-T0091,Kabir Verma,Live Band,Jaipur,60900,3.6,2025-03-25 22:16:38
-T0092,Nisha Rao,Anchor,Surat,27800,3.4,24/05/2024 16:48
-T0093,Aarav Iyer,Singer,Kolkata,43400,3.2,2024-07-18 11:18:36
-T0094,Krish Gupta,Stand-up Comedian,Bengaluru,78300,3.7,2025-04-09 19:58:54
-T0095,Dhruv Gupta,Magician,Surat,21200,4.8,2024-03-29 18:07:22
-T0096,Ananya Verma,Anchor,Delhi,29800,3.5,2024-11-30 15:40:47
-T0097,Riya Iyer,DJ,Mumbai,30600,3.4,2025-03-19 11:53:35
-T0098,Priya Rao,Singer,Mumbai,49600,3.4,2024-09-08 11:43:12
-T0099,Ishaan Kapoor,Dancer,Bengaluru,20900,3.7,2025-05-23 22:05:33
-T0100,Tanvi Sharma,Anchor,Hyderabad,6100,4.1,2024-03-09 19:11:02
-T0101,Diya Nair,Live Band,Hyderabad,105400,4.3,2025-10-08 16:42:11
-T0102,Priya Joshi,Anchor,Surat,34700,4.1,2025-05-11 13:34:30
-T0103,Ananya Sharma,Anchor,Surat,9700,4.9,2025-03-05 18:27:07
-T0104,Meera Rao,Photographer,Pune,14400,4.5,2025-02-11 20:55:31
-T0105,Sneha Shah,Anchor,Surat,6900,4.1,2024-10-01 16:49:20
-T0106,Dhruv Bose,Photographer,Hyderabad,34000,4.0,2025-03-28 08:17:31
-T0107,Pooja Bose,Photographer,Surat,10000,3.9,2025-04-03 10:34:13
-T0108,Aarav Singh,DJ,Bengaluru,31600,4.2,2025-09-11 14:05:49
-T0109,Nisha Sharma,Photographer,Mumbai,11200,3.6,2025-06-15 10:53:34
-T0110,Ishaan Desai,Anchor,Bengaluru,15500,3.8,17/01/2025 19:15
-T0111,Meera Shah,Singer,Kolkata,57500,4.1,14/04/2024 10:18
-T0112,Priya Kapoor,Anchor,Surat,7100,4.7,2024-05-06 14:08:52
-T0113,Sneha Shah,Live Band,Delhi,138000,3.3,2024-03-19 08:47:53
-T0114,Tanvi Rao,Dancer,Chennai,8100,3.5,2025-02-04 12:50:20
-T0115,Dhruv Kapoor,Singer,Surat,27800,3.6,2025-04-14 17:30:24
-T0116,Yash Bose,DJ,Hyderabad,24600,3.7,2025-07-28 19:34:32
-T0117,Krish Nair,Singer,Hyderabad,40600,4.6,2025-01-16 11:36:01
-T0118,Yash Iyer,Anchor,Pune,20600,4.2,2025-05-03 10:51:40
-T0119,Meera Joshi,DJ,Bengaluru,46800,4.8,2024-07-31 11:05:09
-T0120,Meera Verma,Stand-up Comedian,Chennai,78600,3.3,2024-08-26 14:19:47
-T0121,Aarav Verma,Dancer,Pune,6200,4.3,2025-08-01 19:13:48
-T0122,Kavya Gupta,Stand-up Comedian,Pune,75500,3.6,2025-10-29 15:32:35
-T0123,Aarav Mehta,DJ,Hyderabad,16900,3.9,2024-03-20 16:47:07
-T0124,Riya Nair,Stand-up Comedian,Mumbai,24900,4.1,2025-03-10 10:47:55
-T0125,Yash Gupta,Magician,Surat,5300,4.0,2024-04-30 22:56:43
-T0126,Yash Desai,Photographer,Chennai,31400,3.5,2025-10-27 18:13:51
-T0127,Ananya Bose,Photographer,Jaipur,23500,3.6,2025-04-18 19:46:54
-T0128,Kabir Mehta,Dancer,Jaipur,22200,3.8,2024-01-11 15:04:00
-T0129,Krish Shah,Anchor,Delhi,12500,4.0,2025-07-04 17:29:38
-T0130,Ishaan Verma,Photographer,Pune,21800,3.2,2025-10-05 12:52:58
-T0131,Nisha Desai,Live Band,Chennai,73100,4.9,16/02/2025 18:42
-T0132,Pooja Patel,Dancer,Ahmedabad,8400,3.5,2024-10-13 10:51:33
-T0133,Tanvi Kapoor,Magician,Chennai,15800,4.3,2025-08-29 22:30:13
-T0134,Kabir Nair,Anchor,Delhi,13100,3.5,21/09/2025 21:00
-T0135,Meera Iyer,Singer,Kolkata,17000,4.0,2025-03-26 12:32:48
-T0136,Riya Iyer,Magician,Hyderabad,17400,3.8,2025-04-30 16:05:56
-T0137,Nisha Nair,Anchor,Surat,11400,4.7,2024-05-26 15:44:50
-T0138,Aarav Rao,DJ,Hyderabad,46600,3.8,2025-10-29 13:54:29
-T0139,Ishaan Reddy,Photographer,Ahmedabad,34800,4.2,2025-09-23 13:11:59
-T0140,Aarav Joshi,Singer,Jaipur,20800,4.1,2025-01-04 12:21:06
-T0141,Dhruv Kapoor,Live Band,Mumbai,90900,3.7,2025-09-13 15:25:02
-T0142,Meera Joshi,Live Band,Mumbai,60900,4.7,2025-08-08 18:29:31
-T0143,Rohan Gupta,DJ,Pune,12500,4.3,2024-01-30 19:11:55
-T0144,Vivaan Iyer,DJ,Delhi,37500,4.0,2024-02-27 09:54:34
-T0145,Ananya Bose,Anchor,Chennai,27500,3.8,2024-01-18 19:10:57
-T0146,Vivaan Patel,Photographer,Hyderabad,7900,4.7,2025-03-02 11:52:48
-T0147,Tanvi Sharma,Live Band,Bengaluru,36000,3.3,2025-03-30 19:32:26
-T0148,Ananya Nair,Singer,Surat,28400,3.8,28/07/2025 17:53
-T0149,Aditya Mehta,Stand-up Comedian,Delhi,21600,3.5,2024-04-02 13:37:40
-T0150,Aditya Bose,Dancer,Ahmedabad,5300,3.9,2025-10-15 19:15:19
-T0151,Yash Mehta,Anchor,Bengaluru,30500,3.3,2024-11-13 12:08:36
-T0152,Kabir Verma,Anchor,Ahmedabad,33400,4.8,2024-10-06 12:44:28
-T0153,Riya Nair,Stand-up Comedian,Chennai,56600,3.8,2025-01-07 21:40:43
-T0154,Ishaan Gupta,Singer,Hyderabad,46400,4.2,2024-06-08 14:22:41
-T0155,Dhruv Patel,Live Band,Pune,52200,4.2,2025-05-30 16:49:13
-T0156,Kabir Nair,Stand-up Comedian,Mumbai,44200,4.1,2024-04-28 10:29:37
-T0157,Diya Rao,Magician,Mumbai,24300,4.5,2024-11-26 22:00:10
-T0158,Yash Mehta,Photographer,Delhi,29100,4.8,2024-07-10 15:34:11
-T0159,Priya Nair,Stand-up Comedian,Chennai,69800,4.5,2025-08-12 21:15:16
-T0160,Arjun Singh,Photographer,Hyderabad,38600,3.3,2024-11-03 22:57:59
-T0161,Aarav Mehta,Magician,Surat,19000,3.9,2025-08-14 16:10:59
-T0162,Vivaan Patel,Anchor,Bengaluru,24600,4.4,2024-05-13 12:50:49
-T0163,Rohan Sharma,Photographer,Hyderabad,37100,4.0,2024-06-18 22:11:19
-T0164,Arjun Mehta,Dancer,Ahmedabad,12700,3.4,2025-03-23 18:35:54
-T0165,Nisha Kapoor,Singer,Bengaluru,39300,3.4,2024-12-18 14:44:13
-T0166,Ananya Singh,Magician,Ahmedabad,20200,3.9,2024-04-08 22:08:25
-T0167,Aditya Iyer,Live Band,Hyderabad,132500,3.9,2025-09-03 15:42:47
-T0168,Diya Iyer,Singer,Chennai,22500,4.6,01/07/2024 13:32
-T0169,Vivaan Sharma,Magician,Ahmedabad,7500,4.1,2024-05-21 12:27:05
-T0170,Meera Shah,Dancer,Bengaluru,18900,3.8,2024-10-18 12:26:11
-T0171,Krish Kapoor,DJ,Delhi,40500,4.4,2024-12-20 21:25:51
-T0172,Kavya Shah,Dancer,Bengaluru,15500,4.1,2025-08-11 15:41:42
-T0173,Krish Joshi,Singer,Hyderabad,27900,4.5,2024-09-21 20:51:58
-T0174,Krish Singh,Photographer,Pune,38000,4.9,2025-07-01 10:27:34
-T0175,Pooja Verma,DJ,Mumbai,19900,4.9,2024-12-11 11:32:52
-T0176,Krish Rao,Stand-up Comedian,Mumbai,67000,3.7,20/04/2025 15:29
-T0177,Aarav Desai,Photographer,Hyderabad,23500,4.4,2024-12-11 12:11:18
-T0178,Tanvi Patel,Singer,Pune,37300,4.3,2024-10-31 13:46:02
-T0179,Rohan Gupta,Magician,Bengaluru,13100,4.2,2024-03-27 10:40:31
-T0180,Riya Joshi,Live Band,Jaipur,70300,3.6,2025-09-24 15:02:04
-T0181,Krish Reddy,Singer,Chennai,17600,4.7,2025-10-15 16:46:05
-T0182,Dhruv Gupta,Live Band,Hyderabad,80400,3.5,23/01/2024 18:47
-T0183,Yash Joshi,Magician,Ahmedabad,8800,3.7,2025-08-07 16:34:54
-T0184,Sneha Verma,Singer,Chennai,32500,3.6,2025-04-29 19:44:49
-T0185,Dhruv Shah,Singer,Hyderabad,47600,4.4,2024-07-04 14:13:01
-T0186,Ananya Patel,Dancer,Surat,14000,4.3,2025-04-18 11:14:01
-T0187,Tanvi Rao,Anchor,Chennai,8100,4.5,2024-10-21 15:37:26
-T0188,Ananya Iyer,Photographer,Jaipur,32500,3.2,2025-07-25 13:52:28
-T0189,Dhruv Reddy,Stand-up Comedian,Kolkata,37600,4.4,2024-06-23 08:42:54
-T0190,Riya Iyer,DJ,Kolkata,41900,3.3,2024-12-19 12:18:48
-T0191,Tanvi Iyer,Stand-up Comedian,Bengaluru,13900,4.3,2025-10-01 17:27:26
-T0192,Arjun Reddy,Singer,Surat,57200,4.5,2025-07-23 22:34:08
-T0193,Krish Joshi,DJ,Hyderabad,16400,3.6,2024-08-11 12:11:55
-T0194,Sneha Bose,Magician,Hyderabad,23000,4.6,2024-12-26 17:17:20
-T0195,Arjun Rao,DJ,Kolkata,30800,4.2,2025-07-02 14:31:48
-T0196,Nisha Rao,Stand-up Comedian,Bengaluru,30600,3.7,2025-02-13 13:48:29
-T0197,Sneha Reddy,DJ,Chennai,35100,4.0,2025-10-30 11:40:01
-T0198,Tanvi Joshi,Dancer,Chennai,25000,5.0,2025-05-30 19:26:01
-T0199,Aditya Iyer,Anchor,Chennai,11500,4.0,2025-10-02 08:47:38
-T0200,Kabir Nair,Magician,Kolkata,23100,4.7,2024-07-16 13:46:55
-T0201,Aarav Sharma,Stand-up Comedian,Pune,36200,3.7,2024-05-15 17:29:29
-T0202,Krish Singh,Stand-up Comedian,Bengaluru,41700,4.1,2025-04-17 17:53:21
-T0203,Vivaan Kapoor,Dancer,Jaipur,13000,3.2,2024-03-12 18:26:55
-T0204,Nisha Patel,Stand-up Comedian,Delhi,60500,4.9,2025-03-03 19:49:38
-T0205,Priya Rao,Singer,Jaipur,36700,3.7,02/03/2024 21:46
-T0206,Krish Mehta,Magician,Jaipur,21800,4.6,2025-03-14 21:16:48
-T0207,Rohan Bose,DJ,Pune,21100,4.4,2025-02-26 11:50:30
-T0208,Meera Singh,DJ,Delhi,31600,4.8,2025-04-14 11:48:16
-T0209,Tanvi Shah,Stand-up Comedian,Jaipur,53300,4.2,2024-09-21 20:08:09
-T0210,Yash Verma,Singer,Pune,22500,3.9,2025-07-31 19:10:36
-T0211,Rohan Mehta,Stand-up Comedian,Surat,67700,4.5,2024-06-07 17:18:54
-T0212,Pooja Shah,Anchor,Ahmedabad,6900,3.7,2025-08-20 12:23:46
-T0213,Rohan Joshi,Magician,Chennai,20600,5.0,2024-06-23 21:32:20
-T0214,Meera Bose,Magician,Bengaluru,20900,4.1,2025-06-21 14:00:42
-T0215,Dhruv Joshi,Photographer,Surat,21700,3.6,2024-07-30 20:46:50
-T0216,Aarav Rao,Anchor,Jaipur,17700,4.2,2025-04-15 19:54:52
-T0217,Priya Kapoor,Anchor,Ahmedabad,30300,4.4,07/01/2025 09:21
-T0218,Arjun Verma,DJ,Jaipur,13700,4.1,2025-08-03 20:47:11
-T0219,Tanvi Verma,Anchor,Jaipur,13500,3.3,2024-06-30 16:17:05
-T0220,Arjun Sharma,DJ,Kolkata,18700,3.3,2024-11-06 17:48:37
-T0221,Aditya Sharma,DJ,Mumbai,45200,4.6,22/11/2024 15:07
-T0222,Meera Verma,Anchor,Kolkata,9300,3.6,2025-08-26 17:00:37
-T0223,Tanvi Singh,DJ,Ahmedabad,39000,4.7,2025-08-26 15:00:16
-T0224,Riya Verma,Live Band,Bengaluru,89600,4.1,2024-12-02 18:19:16
-T0225,Kavya Patel,Anchor,Surat,17200,4.1,28/07/2025 20:11
-T0226,Sneha Kapoor,Stand-up Comedian,Bengaluru,75000,3.3,2024-07-02 12:06:59
-T0227,Ishaan Verma,Photographer,Ahmedabad,19000,4.6,2024-04-21 16:19:20
-T0228,Rohan Iyer,Stand-up Comedian,Surat,23500,3.6,2025-09-16 10:12:49
-T0229,Riya Nair,Dancer,Chennai,10200,3.8,2024-06-09 18:38:50
-T0230,Yash Iyer,Live Band,Surat,55000,4.9,2025-04-28 10:19:21
-T0231,Sneha Shah,Photographer,Surat,36500,4.2,2025-03-11 20:25:03
-T0232,Ishaan Sharma,Photographer,Jaipur,16200,3.2,2024-10-07 18:45:16
-T0233,Ananya Desai,Photographer,Pune,8600,4.6,2025-03-13 16:47:12
-T0234,Ananya Gupta,Stand-up Comedian,Delhi,45900,3.6,2024-03-17 15:46:37
-T0235,Tanvi Joshi,Singer,Hyderabad,59200,3.6,13/05/2025 14:03
-T0236,Yash Patel,Photographer,Kolkata,25100,4.0,2025-01-13 15:08:56
-T0237,Pooja Sharma,Photographer,Bengaluru,34100,4.3,2024-06-03 16:05:28
-T0238,Rohan Singh,Live Band,Kolkata,98000,4.4,2024-10-25 20:04:55
-T0239,Kavya Sharma,Photographer,Jaipur,30700,3.5,2024-08-07 15:23:21
-T0240,Sneha Reddy,Live Band,Chennai,58500,3.5,2024-01-24 14:51:31
-T0241,Vivaan Desai,Singer,Pune,41600,4.2,2024-01-17 21:51:20
-T0242,Aditya Joshi,Stand-up Comedian,Chennai,47000,4.3,2024-12-07 09:35:49
-T0243,Tanvi Kapoor,Dancer,Delhi,21800,4.9,2025-08-10 11:48:04
-T0244,Rohan Kapoor,Magician,Jaipur,14100,4.8,2025-04-07 13:04:11
-T0245,Priya Joshi,Photographer,Kolkata,36800,4.8,2025-03-18 12:00:39
-T0246,Dhruv Rao,Singer,Ahmedabad,8600,4.0,2024-11-26 11:37:43
-T0247,Pooja Mehta,Stand-up Comedian,Chennai,36300,4.8,2024-12-29 11:49:09
-T0248,Vivaan Singh,Dancer,Mumbai,8300,4.3,2025-06-30 10:34:22
-T0249,Kabir Reddy,Photographer,Ahmedabad,27700,3.6,2024-08-01 12:14:59
-T0250,Priya Shah,Photographer,Bengaluru,8800,3.4,2025-03-26 15:55:47
-T0251,Ishaan Sharma,Anchor,Mumbai,18500,4.0,2025-04-02 20:24:37
-T0252,Krish Mehta,DJ,Kolkata,21500,4.5,2025-08-15 20:13:07
-T0253,Aditya Singh,Photographer,Hyderabad,27800,3.6,2024-07-14 16:23:30
-T0254,Sneha Reddy,DJ,Mumbai,39900,3.9,2024-01-08 21:06:22
-T0255,Yash Sharma,Live Band,Delhi,134600,4.9,2025-03-20 19:05:41
-T0256,Ananya Shah,Magician,Mumbai,20400,4.5,2024-10-08 10:54:15
-T0257,Meera Singh,Singer,Kolkata,16400,3.5,2024-06-08 08:03:38
-T0258,Sneha Mehta,Live Band,Chennai,73700,4.7,2025-02-28 10:59:33
-T0259,Ishaan Verma,Dancer,Delhi,17000,3.3,2024-06-15 14:40:23
-T0260,Ananya Shah,Live Band,Pune,106500,4.6,2024-01-30 22:30:02
-T0261,Tanvi Gupta,Dancer,Mumbai,18400,3.9,2025-07-06 16:10:10
-T0262,Krish Nair,Photographer,Delhi,21600,5.0,2025-03-05 15:26:54
-T0263,Meera Nair,Stand-up Comedian,Chennai,27600,3.2,2025-10-14 22:57:16
-T0264,Pooja Sharma,Photographer,Jaipur,13300,4.5,2025-05-19 10:14:32
-T0265,Yash Bose,Dancer,Delhi,12400,4.5,2024-04-07 17:06:15
-T0266,Kavya Kapoor,Dancer,Surat,28900,4.5,2024-12-02 17:33:33
-T0267,Rohan Joshi,Live Band,Bengaluru,124600,4.0,01/12/2024 19:59
-T0268,Vivaan Rao,Magician,Ahmedabad,6600,3.2,2024-07-05 20:15:10
-T0269,Ishaan Kapoor,Singer,Jaipur,45500,4.7,2025-05-10 21:52:36
-T0270,Krish Gupta,Anchor,Chennai,20800,4.2,2024-09-26 12:41:49
-T0271,Meera Singh,Photographer,Bengaluru,29100,3.8,18/09/2024 16:29
-T0272,Aarav Desai,Photographer,Delhi,24200,4.0,2025-01-09 10:06:14
-T0273,Diya Verma,DJ,Kolkata,17900,3.4,2024-10-29 15:27:35
-T0274,Riya Sharma,DJ,Bengaluru,43100,4.7,2025-02-11 10:53:43
-T0275,Rohan Joshi,Singer,Pune,21000,4.3,22/06/2025 21:33
-T0276,Krish Kapoor,Photographer,Kolkata,22100,3.9,2024-06-19 10:40:40
-T0277,Tanvi Reddy,Anchor,Bengaluru,33600,4.9,07/07/2025 21:12
-T0278,Meera Nair,Magician,Hyderabad,14700,4.9,2025-06-18 13:08:46
-T0279,Ishaan Bose,Singer,Surat,12900,4.4,2025-07-23 19:39:38
-T0280,Kabir Singh,Singer,Hyderabad,57500,3.5,2024-05-23 20:15:25
-T0281,Diya Patel,Magician,Chennai,17800,3.6,2024-07-17 11:17:08
-T0282,Dhruv Singh,DJ,Bengaluru,48400,4.0,2024-07-29 13:00:40
-T0283,Arjun Kapoor,Live Band,Delhi,93700,4.3,2025-10-05 15:19:52
-T0284,Vivaan Reddy,Stand-up Comedian,Delhi,30100,4.8,2024-12-15 21:57:16
-T0285,Meera Singh,Stand-up Comedian,Chennai,65800,4.8,2024-06-21 12:14:33
-T0286,Krish Rao,Photographer,Jaipur,22800,4.0,2025-03-18 20:17:53
-T0287,Sneha Kapoor,Live Band,Surat,143600,4.1,17/10/2025 21:16
-T0288,Pooja Reddy,DJ,Ahmedabad,41800,4.1,2025-08-22 18:17:06
-T0289,Priya Shah,Stand-up Comedian,Chennai,59300,4.8,2025-06-15 17:06:37
-T0290,Arjun Iyer,DJ,Delhi,47700,4.9,2024-04-30 17:43:45
-T0291,Kavya Rao,Magician,Mumbai,17900,4.4,2024-12-21 15:36:55
-T0292,Aarav Kapoor,Magician,Mumbai,19100,4.2,2024-08-09 13:06:18
-T0293,Diya Iyer,Singer,Jaipur,55800,3.8,2024-09-16 11:17:28
-T0294,Nisha Kapoor,Photographer,Surat,37000,3.6,2024-06-13 13:47:25
-T0295,Nisha Gupta,Dancer,Delhi,21400,3.8,2024-12-07 20:53:14
-T0296,Tanvi Nair,Live Band,Delhi,38300,3.9,2025-10-16 18:11:48
-T0297,Kavya Bose,Live Band,Jaipur,137200,3.8,2024-12-25 13:48:10
-T0298,Riya Gupta,Photographer,Delhi,8000,4.2,2024-07-13 18:35:18
-T0299,Aditya Gupta,Dancer,Chennai,18000,3.6,2024-03-18 17:58:56
-T0300,Rohan Bose,Live Band,Pune,44100,3.8,2025-06-29 14:06:54
-T0301,Arjun Nair,Live Band,Chennai,105400,3.8,2024-03-25 21:02:15
-T0302,Arjun Sharma,Live Band,Jaipur,28500,4.7,2024-08-17 22:14:28
-T0303,Aarav Rao,Anchor,Mumbai,10800,3.6,2024-10-30 17:30:53
-T0304,Pooja Bose,Anchor,Bengaluru,19500,4.2,2025-06-15 22:24:47
-T0305,Arjun Iyer,Photographer,Hyderabad,24300,3.9,2025-01-14 16:22:04
-T0306,Krish Bose,Dancer,Ahmedabad,15500,4.2,2025-07-05 20:32:45
-T0307,Nisha Rao,Photographer,Chennai,13900,4.5,2024-08-21 11:29:17
-T0308,Sneha Patel,Singer,Chennai,38200,4.1,2025-03-24 10:01:35
-T0309,Diya Patel,Singer,Jaipur,30800,3.3,2024-05-31 19:17:36
-T0310,Rohan Reddy,Singer,Chennai,54800,4.0,2025-05-17 11:42:28
-T0311,Riya Reddy,Live Band,Ahmedabad,68300,4.6,2025-08-06 10:49:34
-T0312,Diya Joshi,Photographer,Chennai,7400,4.5,2024-02-24 09:49:04
-T0313,Kabir Rao,Magician,Ahmedabad,10300,5.0,2024-09-11 10:01:41
-T0314,Pooja Gupta,DJ,Delhi,31700,4.9,2024-04-06 18:24:51
-T0315,Diya Mehta,Stand-up Comedian,Pune,28200,3.4,2024-07-06 19:27:56
-T0316,Diya Kapoor,DJ,Surat,22100,3.6,2025-02-15 18:05:21
-T0317,Vivaan Desai,DJ,Surat,44300,4.8,21/01/2024 08:43
-T0318,Yash Shah,Singer,Mumbai,42700,3.8,2024-01-05 20:57:36
-T0319,Kabir Desai,DJ,Ahmedabad,21300,4.3,2025-10-13 11:22:06
-T0320,Kavya Gupta,Dancer,Pune,24700,3.5,2025-08-10 21:56:49
-T0321,Nisha Bose,Dancer,Mumbai,19600,3.3,2025-09-29 20:07:51
-T0322,Kabir Bose,Live Band,Pune,39100,4.3,2024-07-03 09:31:12
-T0323,Krish Kapoor,Photographer,Kolkata,36800,4.6,2025-02-02 16:04:21
-T0324,Vivaan Iyer,Dancer,Jaipur,12800,4.6,2024-07-11 08:58:58
-T0325,Riya Joshi,DJ,Delhi,44100,3.8,2025-11-01 17:44:34
-T0326,Ishaan Verma,Anchor,Pune,15300,4.0,2024-05-18 18:27:25
-T0327,Nisha Nair,DJ,Mumbai,42100,3.4,2025-05-18 17:24:19
-T0328,Ishaan Patel,Live Band,Mumbai,126000,4.7,2025-06-24 12:57:37
-T0329,Vivaan Verma,Dancer,Pune,26000,4.2,2024-02-19 14:12:22
-T0330,Kabir Desai,Singer,Hyderabad,52800,4.1,04/06/2025 13:43
-T0331,Ananya Patel,Anchor,Jaipur,9200,4.8,2024-07-09 19:13:31
-T0332,Krish Bose,Singer,Hyderabad,11000,4.8,2024-07-29 12:00:57
-T0333,Priya Shah,Photographer,Hyderabad,18600,3.9,2024-08-21 10:09:38
-T0334,Yash Sharma,Live Band,Hyderabad,140600,4.5,2025-08-07 22:41:47
-T0335,Ishaan Rao,Magician,Hyderabad,5300,3.9,2025-02-27 20:31:16
-T0336,Arjun Patel,Magician,Jaipur,6400,4.4,2024-05-11 18:07:07
-T0337,Dhruv Kapoor,Stand-up Comedian,Bengaluru,18700,3.8,2025-07-03 19:59:44
-T0338,Krish Reddy,Live Band,Chennai,62300,3.4,2024-09-24 21:56:56
-T0339,Vivaan Nair,DJ,Jaipur,46400,3.4,2024-07-24 15:06:07
-T0340,Tanvi Iyer,Magician,Delhi,11000,3.6,2024-03-10 15:47:09
-T0341,Ananya Shah,Singer,Kolkata,51400,4.6,2024-07-12 17:00:09
-T0342,Vivaan Reddy,Live Band,Bengaluru,145800,4.0,2024-12-24 14:09:18
-T0343,Kavya Shah,Anchor,Ahmedabad,12000,4.4,2024-12-09 21:28:04
-T0344,Ananya Shah,Live Band,Bengaluru,98000,4.2,2024-05-26 09:43:04
-T0345,Rohan Bose,Singer,Bengaluru,48500,3.9,25/11/2024 09:43
-T0346,Krish Rao,Singer,Mumbai,44900,4.6,31/01/2025 11:48
-T0347,Yash Kapoor,DJ,Jaipur,11300,4.4,2025-08-08 17:24:28
-T0348,Kavya Nair,Anchor,Jaipur,28400,3.7,2025-09-19 22:57:09
-T0349,Kabir Reddy,Photographer,Bengaluru,21700,4.3,2024-10-20 12:56:10
-T0350,Sneha Gupta,Singer,Surat,36300,3.3,2024-05-27 22:34:54
-T0351,Sneha Bose,Magician,Pune,9100,4.9,2024-08-01 14:29:46
-T0352,Priya Mehta,Magician,Pune,20200,3.8,2024-12-11 19:33:13
-T0353,Kavya Desai,Anchor,Ahmedabad,24600,3.9,2025-09-25 21:48:50
-T0354,Nisha Kapoor,Live Band,Hyderabad,53000,4.0,2024-05-24 15:19:57
-T0355,Kabir Kapoor,Magician,Ahmedabad,6700,3.8,2024-08-10 14:59:33
-T0356,Kabir Verma,Stand-up Comedian,Ahmedabad,13100,4.2,2025-01-30 19:43:36
-T0357,Kavya Sharma,Magician,Ahmedabad,23800,3.9,2024-06-03 21:47:08
-T0358,Vivaan Kapoor,Stand-up Comedian,Chennai,51400,4.2,19/09/2025 09:50
-T0359,Diya Sharma,Singer,Pune,11500,3.8,2024-04-02 19:09:13
-T0360,Kavya Nair,DJ,Chennai,33800,4.3,2024-11-19 13:45:11
-T0361,Krish Desai,DJ,Bengaluru,46800,3.5,2024-06-04 22:39:26
-T0362,Rohan Bose,Stand-up Comedian,Ahmedabad,46900,4.4,26/04/2024 15:06
-T0363,Aarav Joshi,Magician,Hyderabad,20500,3.5,2025-05-03 19:52:23
-T0364,Pooja Iyer,Dancer,Mumbai,19700,4.9,2025-05-18 22:21:05
-T0365,Priya Bose,DJ,Bengaluru,21600,3.7,2025-10-01 10:07:59
-T0366,Aditya Iyer,Anchor,Pune,26800,4.5,26/10/2024 17:51
-T0367,Dhruv Desai,Magician,Pune,10500,3.5,2024-09-15 22:58:01
-T0368,Sneha Iyer,Dancer,Ahmedabad,6700,3.7,2024-11-09 08:17:47
-T0369,Tanvi Shah,Stand-up Comedian,Pune,20500,3.3,2025-07-18 19:36:01
-T0370,Dhruv Gupta,Anchor,Hyderabad,21400,3.3,2025-02-01 14:21:23
-T0371,Dhruv Desai,Magician,Pune,18300,4.9,2024-05-15 11:31:18
-T0372,Aarav Singh,Stand-up Comedian,Pune,21100,4.8,2025-06-05 10:51:48
-T0373,Arjun Singh,DJ,Pune,21600,3.5,07/03/2024 09:55
-T0374,Pooja Kapoor,Singer,Pune,56300,3.3,2025-09-24 21:29:40
-T0375,Aditya Mehta,DJ,Mumbai,18000,3.6,22/05/2024 09:45
-T0376,Riya Sharma,Anchor,Mumbai,12900,3.9,2024-03-22 15:52:12
-T0377,Pooja Rao,Stand-up Comedian,Jaipur,34400,4.5,2024-10-21 21:03:28
-T0378,Nisha Joshi,Singer,Bengaluru,13200,3.7,2024-07-21 11:44:07
-T0379,Arjun Mehta,DJ,Bengaluru,22300,4.6,2024-11-25 14:40:53
-T0380,Diya Gupta,Magician,Surat,21600,4.0,2024-08-11 11:33:00
-T0381,Meera Iyer,Live Band,Bengaluru,61900,3.3,2024-03-07 22:46:03
-T0382,Aditya Iyer,Magician,Jaipur,7600,5.0,2024-01-13 17:49:58
-T0383,Meera Iyer,DJ,Surat,47300,4.0,2024-11-22 15:19:48
-T0384,Diya Reddy,Anchor,Chennai,13500,3.3,2024-06-23 15:56:29
-T0385,Priya Reddy,Magician,Jaipur,20200,3.5,2025-04-08 08:55:08
-T0386,Kabir Mehta,Magician,Hyderabad,9900,3.2,09/01/2025 17:11
-T0387,Aarav Nair,Magician,Bengaluru,20500,3.8,2024-10-04 14:10:19
-T0388,Meera Reddy,Live Band,Ahmedabad,54800,4.3,2025-05-13 14:54:10
-T0389,Meera Joshi,Singer,Delhi,31200,4.9,2024-03-09 12:09:15
-T0390,Yash Kapoor,Stand-up Comedian,Hyderabad,38400,3.2,2025-05-17 10:21:40
-T0391,Ananya Gupta,Magician,Chennai,9000,4.2,2024-05-12 13:51:44
-T0392,Sneha Sharma,Photographer,Delhi,38000,4.0,2024-01-19 11:20:44
-T0393,Ananya Gupta,Photographer,Surat,38200,3.8,2025-07-22 11:57:08
-T0394,Arjun Nair,Anchor,Chennai,29200,3.6,16/09/2025 17:30
-T0395,Riya Nair,DJ,Bengaluru,35200,3.8,2025-09-30 15:38:57
-T0396,Dhruv Gupta,Live Band,Jaipur,33800,4.6,2025-02-02 10:23:54
-T0397,Diya Rao,Stand-up Comedian,Ahmedabad,42300,3.2,2025-10-10 17:30:35
-T0398,Nisha Sharma,Live Band,Jaipur,66900,4.3,2024-11-17 21:51:41
-T0399,Riya Verma,DJ,Mumbai,29400,4.1,2024-07-18 11:50:24
-T0400,Aarav Shah,Singer,Surat,27500,3.5,2024-07-28 18:41:48
+T0001,Diya Gupta,Singer,Hyderabad,24000,4.2,2024-10-31 09:43:02
+T0002,Dhruv Shah,Dancer,Kolkata,7200,3.7,05/06/2024 16:05
+T0003,Meera Desai,Live Band,Delhi,80400,4.3,2025-03-10 15:41:50
+T0004,Pooja Nair,Dancer,Delhi,29900,4.2,15/10/2024 21:58
+T0005,Meera Verma,Dancer,Surat,5700,4.4,2024-07-11 11:46:13
+T0006,Vivaan Singh,Dancer,Mumbai,8400,3.9,2025-02-25 08:18:53
+T0007,Arjun Iyer,DJ,Surat,10800,3.6,2024-04-23 13:21:47
+T0008,Rohan Kapoor,Live Band,Mumbai,42500,4.6,2025-04-28 18:08:43
+T0009,Meera Reddy,Photographer,Jaipur,34700,4.4,2024-05-13 20:49:04
+T0010,Kavya Bose,Stand-up Comedian,Jaipur,69500,4.1,2025-03-09 13:55:04
+T0011,Tanvi Desai,Stand-up Comedian,Delhi,70900,4.6,2024-05-11 09:34:36
+T0012,Arjun Shah,Stand-up Comedian,Mumbai,31100,4.1,2024-10-11 12:23:07
+T0013,Aditya Kapoor,Photographer,Kolkata,29400,4.9,2025-02-23 19:50:29
+T0014,Aarav Nair,Anchor,Delhi,15200,4.2,2025-07-05 17:42:25
+T0015,Ananya Desai,Singer,Delhi,24300,4.8,2024-12-22 13:39:12
+T0016,Rohan Shah,DJ,Pune,45300,4.4,2024-09-01 13:57:17
+T0017,Aditya Kapoor,Anchor,Ahmedabad,31100,3.5,20/08/2025 17:20
+T0018,Kavya Shah,Magician,Kolkata,12500,4.7,2024-11-17 10:03:47
+T0019,Dhruv Mehta,DJ,Ahmedabad,33300,4.2,2025-04-14 08:43:57
+T0020,Vivaan Nair,Photographer,Ahmedabad,29100,3.7,2024-11-23 20:58:33
+T0021,Nisha Singh,Magician,Jaipur,19900,4.8,2025-05-30 17:59:56
+T0022,Rohan Kapoor,Dancer,Mumbai,8500,4.0,2024-02-09 18:00:59
+T0023,Yash Reddy,Live Band,Delhi,89800,4.6,2024-05-07 09:44:28
+T0024,Aarav Gupta,Stand-up Comedian,Surat,12000,4.9,2024-04-07 12:35:27
+T0025,Rohan Reddy,DJ,Hyderabad,44200,4.9,2024-09-20 10:49:18
+T0026,Meera Patel,Stand-up Comedian,Surat,17800,4.2,2025-07-30 09:51:01
+T0027,Ananya Nair,Stand-up Comedian,Mumbai,71100,3.6,2024-08-24 20:03:44
+T0028,Yash Rao,Live Band,Mumbai,54400,3.6,2025-04-19 14:42:27
+T0029,Vivaan Verma,Stand-up Comedian,Chennai,43600,4.6,2024-03-02 20:14:32
+T0030,Riya Bose,Stand-up Comedian,Chennai,68000,4.8,2025-09-01 17:36:09
+T0031,Riya Patel,Dancer,Jaipur,14300,3.7,2024-01-23 09:59:59
+T0032,Yash Sharma,Singer,Kolkata,14100,4.6,2025-03-12 10:15:05
+T0033,Krish Mehta,Photographer,Pune,31800,4.1,09/04/2024 15:23
+T0034,Kavya Verma,Stand-up Comedian,Mumbai,17500,3.7,2024-09-08 11:46:53
+T0035,Ananya Sharma,Magician,Surat,20400,5.0,30/01/2024 14:08
+T0036,Dhruv Patel,Dancer,Delhi,11700,4.7,2024-03-15 18:04:07
+T0037,Meera Patel,Singer,Bengaluru,49900,3.9,2024-01-29 11:47:25
+T0038,Kabir Patel,Anchor,Mumbai,7700,4.8,2025-01-04 18:19:16
+T0039,Nisha Verma,Magician,Ahmedabad,19300,4.7,2025-01-09 18:08:20
+T0040,Ananya Kapoor,DJ,Hyderabad,18100,4.9,2024-04-21 20:39:36
+T0041,Aditya Desai,Live Band,Bengaluru,60400,4.6,2025-02-27 12:54:52
+T0042,Priya Desai,Anchor,Pune,20400,4.9,2025-07-02 10:46:41
+T0043,Pooja Rao,Singer,Delhi,43000,4.7,2024-10-03 21:42:19
+T0044,Diya Joshi,Dancer,Bengaluru,11300,3.8,2024-07-18 11:52:22
+T0045,Riya Shah,Anchor,Pune,27900,3.5,2025-10-22 13:01:59
+T0046,Kavya Singh,Photographer,Jaipur,10000,3.4,2025-06-04 11:23:16
+T0047,Meera Nair,Live Band,Bengaluru,144500,3.5,2025-01-01 15:30:16
+T0048,Arjun Shah,Live Band,Hyderabad,99100,4.6,2024-09-27 12:27:18
+T0049,Riya Bose,Singer,Mumbai,36500,4.2,2025-01-30 10:24:19
+T0050,Ishaan Nair,Dancer,Jaipur,29300,4.7,2025-01-07 15:37:14
+T0051,Rohan Patel,Photographer,Hyderabad,26000,4.2,2024-01-22 08:56:54
+T0052,Diya Gupta,Stand-up Comedian,Pune,30600,4.7,16/09/2024 11:38
+T0053,Arjun Mehta,Magician,Chennai,7000,4.7,2025-09-21 21:40:47
+T0054,Rohan Iyer,Singer,Chennai,36900,3.9,2024-05-26 18:57:50
+T0055,Vivaan Sharma,Stand-up Comedian,Ahmedabad,48900,4.4,2024-05-07 10:23:03
+T0056,Tanvi Desai,Anchor,Chennai,30600,3.6,2024-10-31 22:33:16
+T0057,Arjun Reddy,Dancer,Kolkata,20100,3.8,2025-08-09 09:50:54
+T0058,Yash Joshi,Live Band,Hyderabad,99700,3.8,2024-09-25 19:47:57
+T0059,Ishaan Gupta,Photographer,Kolkata,36900,3.5,2024-04-28 09:31:45
+T0060,Rohan Bose,Dancer,Delhi,19400,3.6,25/06/2025 18:17
+T0061,Rohan Nair,Anchor,Ahmedabad,25700,4.8,2025-02-07 14:06:29
+T0062,Dhruv Gupta,Live Band,Mumbai,118100,5.0,2024-10-10 22:24:21
+T0063,Riya Patel,DJ,Bengaluru,15300,3.9,19/07/2025 09:01
+T0064,Kabir Shah,Dancer,Bengaluru,28200,4.5,2025-06-28 15:49:41
+T0065,Rohan Nair,Photographer,Bengaluru,30400,5.0,2025-06-22 20:59:57
+T0066,Ananya Gupta,Stand-up Comedian,Bengaluru,45800,4.3,2024-07-30 12:13:58
+T0067,Ishaan Joshi,Stand-up Comedian,Bengaluru,35400,4.1,2025-03-27 14:49:47
+T0068,Priya Shah,DJ,Delhi,32600,3.2,2024-02-12 15:28:48
+T0069,Pooja Kapoor,Live Band,Surat,50400,3.9,2025-06-18 20:24:50
+T0070,Diya Nair,Photographer,Jaipur,21200,3.9,2024-03-10 11:07:01
+T0071,Nisha Nair,Singer,Chennai,44700,3.6,2025-07-26 11:01:42
+T0072,Arjun Nair,Photographer,Jaipur,10400,3.6,2025-09-29 15:54:53
+T0073,Dhruv Patel,DJ,Chennai,18500,5.0,2025-05-02 19:19:33
+T0074,Aarav Desai,Dancer,Jaipur,27400,4.3,2025-01-17 10:26:34
+T0075,Aarav Desai,Singer,Mumbai,47800,3.5,28/04/2025 18:40
+T0076,Dhruv Iyer,Dancer,Delhi,29700,4.3,2025-06-18 10:15:38
+T0077,Aditya Rao,Photographer,Mumbai,34100,3.6,2024-05-14 13:51:39
+T0078,Tanvi Shah,Stand-up Comedian,Delhi,56000,3.8,16/04/2025 11:10
+T0079,Aditya Nair,Singer,Mumbai,36400,3.7,2025-09-11 13:00:10
+T0080,Riya Kapoor,Live Band,Ahmedabad,41000,3.3,2024-01-25 16:27:31
+T0081,Aarav Joshi,Stand-up Comedian,Pune,52500,3.8,08/07/2025 13:36
+T0082,Kavya Mehta,Photographer,Surat,9800,4.7,2025-09-25 22:15:25
+T0083,Riya Reddy,Live Band,Hyderabad,113800,4.0,2024-05-11 13:06:34
+T0084,Arjun Kapoor,Live Band,Bengaluru,125600,3.8,2024-02-10 16:17:48
+T0085,Meera Bose,Singer,Surat,52700,3.5,2025-02-14 14:16:42
+T0086,Krish Reddy,Live Band,Ahmedabad,104300,4.8,2025-08-10 20:56:58
+T0087,Nisha Kapoor,Magician,Surat,19700,4.0,2024-02-04 22:44:26
+T0088,Aditya Shah,Photographer,Jaipur,27600,4.3,2024-10-04 14:41:51
+T0089,Riya Nair,Stand-up Comedian,Hyderabad,29800,4.9,2024-10-23 17:15:41
+T0090,Kabir Verma,Photographer,Jaipur,21200,3.3,2025-04-29 17:13:56
+T0091,Rohan Bose,Magician,Pune,13700,4.1,2025-09-03 22:16:15
+T0092,Vivaan Nair,Stand-up Comedian,Surat,11900,3.2,2025-03-26 18:37:12
+T0093,Pooja Mehta,DJ,Jaipur,43400,3.9,2025-01-17 14:57:44
+T0094,Kabir Nair,Dancer,Mumbai,29800,4.4,2024-08-13 11:21:49
+T0095,Aditya Mehta,Dancer,Hyderabad,16900,5.0,10/05/2025 21:15
+T0096,Pooja Patel,Photographer,Kolkata,37000,3.8,2025-08-12 13:14:09
+T0097,Pooja Desai,Dancer,Hyderabad,16200,3.2,24/01/2025 20:46
+T0098,Tanvi Shah,Photographer,Kolkata,39200,3.9,2024-08-05 19:13:01
+T0099,Ishaan Mehta,Live Band,Ahmedabad,34600,3.9,2025-10-14 17:32:20
+T0100,Kavya Rao,Live Band,Chennai,105800,4.8,2025-03-30 08:47:31
+T0101,Priya Patel,Magician,Mumbai,6400,3.7,2025-05-25 21:17:50
+T0102,Aditya Gupta,Stand-up Comedian,Mumbai,14100,4.5,2024-10-11 21:42:31
+T0103,Priya Sharma,Live Band,Hyderabad,50800,4.0,2025-07-27 16:58:44
+T0104,Yash Rao,Dancer,Pune,7600,4.5,2025-05-04 08:47:20
+T0105,Rohan Verma,Photographer,Hyderabad,39900,3.4,2025-03-15 20:34:46
+T0106,Arjun Kapoor,DJ,Bengaluru,28000,4.1,2025-05-15 09:16:06
+T0107,Pooja Mehta,Stand-up Comedian,Hyderabad,32700,4.5,2024-07-31 09:40:10
+T0108,Kabir Patel,Anchor,Chennai,24900,4.8,20/06/2025 13:36
+T0109,Aarav Verma,Stand-up Comedian,Ahmedabad,26100,4.4,2024-05-21 19:17:32
+T0110,Dhruv Patel,Photographer,Jaipur,34500,3.3,2025-05-09 19:29:41
+T0111,Pooja Rao,Magician,Surat,5200,4.0,2024-11-19 11:36:05
+T0112,Meera Bose,Magician,Pune,15200,4.4,2025-03-26 20:52:42
+T0113,Dhruv Nair,Magician,Jaipur,17200,3.9,2025-03-19 14:02:35
+T0114,Sneha Verma,Singer,Pune,40800,3.5,2025-10-18 13:56:20
+T0115,Tanvi Desai,DJ,Pune,42200,3.7,2024-03-04 16:31:33
+T0116,Dhruv Mehta,Stand-up Comedian,Jaipur,28800,3.7,04/01/2025 10:00
+T0117,Nisha Nair,Photographer,Hyderabad,9700,3.5,2025-09-13 20:43:14
+T0118,Meera Mehta,Magician,Mumbai,14000,3.9,2024-03-04 12:26:55
+T0119,Aditya Verma,Anchor,Mumbai,25100,3.5,08/09/2024 11:03
+T0120,Aditya Patel,Anchor,Ahmedabad,24600,4.7,2024-09-04 22:07:51
+T0121,Riya Desai,Live Band,Mumbai,112600,3.8,2025-02-14 13:21:33
+T0122,Priya Patel,Photographer,Surat,15700,3.5,2024-12-30 13:04:17
+T0123,Riya Sharma,Stand-up Comedian,Pune,43200,4.5,2025-04-10 13:04:59
+T0124,Aditya Kapoor,Anchor,Kolkata,27300,4.5,2025-04-12 11:21:22
+T0125,Nisha Gupta,Magician,Ahmedabad,19200,4.7,2024-07-27 20:36:22
+T0126,Rohan Iyer,Magician,Delhi,13200,4.4,20/04/2025 18:24
+T0127,Sneha Mehta,DJ,Chennai,49300,5.0,2025-08-20 12:55:27
+T0128,Kabir Joshi,Live Band,Jaipur,108100,4.5,2025-03-07 11:25:51
+T0129,Krish Nair,Live Band,Hyderabad,43000,4.7,2025-06-21 17:29:12
+T0130,Meera Rao,Singer,Mumbai,13900,4.4,14/05/2024 09:38
+T0131,Kavya Mehta,Photographer,Mumbai,15300,4.2,2024-07-11 09:58:08
+T0132,Diya Gupta,Photographer,Chennai,11900,4.3,2024-02-12 20:24:10
+T0133,Priya Iyer,Live Band,Bengaluru,79700,3.3,2024-06-03 14:26:13
+T0134,Rohan Verma,Anchor,Ahmedabad,25700,3.3,2024-12-27 11:46:08
+T0135,Aarav Sharma,Photographer,Kolkata,22800,4.9,2024-04-03 08:41:31
+T0136,Yash Desai,Live Band,Surat,33600,3.3,2024-06-12 12:12:48
+T0137,Tanvi Sharma,Singer,Surat,40000,3.2,2025-01-12 19:55:15
+T0138,Aarav Mehta,Singer,Chennai,46300,4.6,2025-09-14 12:17:00
+T0139,Meera Patel,Anchor,Mumbai,8800,3.2,2025-09-26 18:35:11
+T0140,Arjun Nair,Photographer,Bengaluru,22800,4.1,2025-05-15 14:22:21
+T0141,Meera Sharma,Magician,Jaipur,7100,4.0,2024-05-10 13:20:19
+T0142,Priya Reddy,DJ,Jaipur,28900,3.5,2024-04-09 14:06:21
+T0143,Rohan Joshi,Anchor,Ahmedabad,25000,4.5,2025-08-13 12:11:29
+T0144,Krish Sharma,Dancer,Pune,7300,4.9,2024-03-01 22:16:53
+T0145,Tanvi Rao,Anchor,Mumbai,24700,3.5,2025-03-23 19:34:39
+T0146,Ishaan Gupta,Photographer,Surat,18900,4.1,02/04/2025 22:53
+T0147,Krish Gupta,Dancer,Chennai,24800,3.6,2024-02-14 17:07:09
+T0148,Aditya Verma,Photographer,Chennai,22900,3.8,2025-01-06 20:11:05
+T0149,Priya Rao,DJ,Bengaluru,37600,3.3,2024-06-30 18:46:43
+T0150,Ishaan Reddy,DJ,Mumbai,13000,4.7,2024-10-09 12:56:13
+T0151,Pooja Singh,Live Band,Ahmedabad,57900,4.5,13/06/2024 20:26
+T0152,Rohan Mehta,Dancer,Mumbai,10100,3.3,2025-10-08 22:56:28
+T0153,Riya Bose,Anchor,Bengaluru,16500,4.1,2025-04-17 22:58:28
+T0154,Ishaan Sharma,Photographer,Delhi,38600,4.3,2024-02-27 16:48:23
+T0155,Sneha Sharma,Singer,Chennai,10900,4.8,2024-02-14 18:08:21
+T0156,Diya Desai,Magician,Jaipur,20600,3.7,2024-12-04 14:07:30
+T0157,Sneha Kapoor,Live Band,Mumbai,85600,3.7,2024-09-04 11:14:11
+T0158,Aditya Iyer,Magician,Hyderabad,16600,3.7,2025-06-25 12:47:26
+T0159,Ananya Singh,Photographer,Jaipur,14900,4.1,2024-11-16 09:52:32
+T0160,Pooja Iyer,Stand-up Comedian,Chennai,61900,3.8,2025-01-30 22:37:26
+T0161,Arjun Gupta,Magician,Mumbai,5400,4.9,2025-10-17 11:28:47
+T0162,Rohan Patel,Dancer,Hyderabad,23700,4.1,2024-10-05 08:36:10
+T0163,Meera Bose,Dancer,Delhi,15700,3.8,2024-09-28 17:40:23
+T0164,Sneha Shah,Anchor,Bengaluru,20800,4.1,2024-08-23 12:04:18
+T0165,Meera Shah,Magician,Ahmedabad,15100,3.5,2024-02-28 16:04:14
+T0166,Aarav Joshi,Dancer,Chennai,10900,3.5,2025-07-26 20:12:23
+T0167,Tanvi Kapoor,Dancer,Ahmedabad,15200,3.5,2025-09-12 13:02:05
+T0168,Aarav Nair,Live Band,Hyderabad,99400,4.2,2024-05-16 20:27:43
+T0169,Kavya Desai,Photographer,Chennai,20000,4.9,2024-02-25 22:13:42
+T0170,Tanvi Shah,Live Band,Jaipur,123500,4.0,2025-02-16 08:28:32
+T0171,Yash Gupta,Live Band,Hyderabad,77300,3.9,2025-02-05 16:14:27
+T0172,Riya Reddy,Singer,Chennai,52600,3.8,2025-10-10 16:10:56
+T0173,Kabir Iyer,Photographer,Kolkata,8100,3.8,2024-11-30 20:40:27
+T0174,Rohan Sharma,Stand-up Comedian,Hyderabad,34200,4.2,2025-01-24 20:58:49
+T0175,Yash Gupta,Stand-up Comedian,Jaipur,30800,4.3,2024-09-07 21:56:26
+T0176,Ishaan Singh,Dancer,Mumbai,20500,4.0,2024-10-03 18:43:15
+T0177,Vivaan Iyer,Live Band,Hyderabad,139700,3.9,2025-03-02 09:59:19
+T0178,Riya Reddy,Magician,Kolkata,7800,5.0,2024-02-19 10:32:52
+T0179,Dhruv Bose,Stand-up Comedian,Surat,32200,4.3,2024-09-13 08:48:15
+T0180,Ananya Reddy,Photographer,Kolkata,12500,4.3,2025-03-13 20:05:14
+T0181,Arjun Rao,Live Band,Kolkata,31200,3.6,2025-07-07 09:34:15
+T0182,Sneha Joshi,DJ,Chennai,35900,3.7,2024-07-14 09:51:08
+T0183,Arjun Kapoor,Anchor,Jaipur,22200,4.9,08/09/2025 17:35
+T0184,Krish Desai,Dancer,Mumbai,10200,3.9,19/03/2024 20:23
+T0185,Ishaan Patel,Dancer,Chennai,12900,3.9,2024-04-11 22:12:15
+T0186,Pooja Desai,Magician,Delhi,12100,4.6,2024-10-25 10:05:10
+T0187,Sneha Nair,Dancer,Delhi,13000,4.3,2025-07-16 10:02:53
+T0188,Kavya Nair,Photographer,Ahmedabad,8200,4.4,2024-04-10 18:20:25
+T0189,Aditya Nair,Singer,Mumbai,8500,4.4,2024-04-17 14:55:21
+T0190,Riya Sharma,Anchor,Bengaluru,32900,4.7,2024-10-28 12:13:50
+T0191,Meera Verma,Stand-up Comedian,Pune,24900,3.8,2024-03-15 14:39:07
+T0192,Meera Mehta,Singer,Kolkata,54900,3.2,08/04/2025 16:11
+T0193,Riya Shah,Live Band,Mumbai,32000,3.6,2025-09-30 21:55:34
+T0194,Ishaan Mehta,Anchor,Chennai,15300,3.4,2025-10-18 09:24:42
+T0195,Aditya Desai,Singer,Chennai,32600,3.5,2024-08-07 11:08:43
+T0196,Rohan Kapoor,Photographer,Jaipur,19200,3.5,2025-01-28 21:02:56
+T0197,Diya Gupta,Anchor,Delhi,9700,4.0,2025-03-23 12:10:33
+T0198,Krish Gupta,Anchor,Hyderabad,11500,4.4,2025-05-20 20:05:25
+T0199,Nisha Reddy,DJ,Hyderabad,17400,4.6,24/04/2025 19:08
+T0200,Dhruv Singh,Photographer,Pune,13300,4.1,2024-07-12 10:27:28
+T0201,Yash Patel,Singer,Bengaluru,19200,4.3,2024-02-11 15:43:51
+T0202,Aarav Iyer,Photographer,Mumbai,20700,4.9,2024-10-16 20:12:04
+T0203,Aarav Nair,Live Band,Delhi,127100,4.4,03/03/2024 13:50
+T0204,Sneha Bose,Live Band,Pune,90800,4.2,2024-06-16 15:28:03
+T0205,Meera Shah,Stand-up Comedian,Surat,76100,4.0,2025-03-22 19:00:35
+T0206,Yash Rao,Anchor,Jaipur,6800,3.7,2025-02-06 08:21:59
+T0207,Kabir Nair,Photographer,Mumbai,28500,4.1,2024-03-27 10:29:41
+T0208,Aarav Patel,Stand-up Comedian,Bengaluru,41800,3.5,2025-07-15 21:44:35
+T0209,Kabir Patel,Dancer,Pune,5400,3.4,20/04/2024 21:12
+T0210,Tanvi Joshi,Anchor,Hyderabad,33800,3.3,2025-06-30 08:23:01
+T0211,Meera Kapoor,Singer,Pune,34300,3.3,2024-03-06 19:53:17
+T0212,Priya Verma,Stand-up Comedian,Delhi,20200,3.3,2025-04-16 16:22:51
+T0213,Aditya Mehta,Magician,Kolkata,21700,4.9,2025-02-19 22:50:50
+T0214,Yash Desai,Singer,Chennai,37300,3.8,2024-01-26 18:05:15
+T0215,Dhruv Rao,DJ,Mumbai,47800,3.4,2024-05-07 22:21:44
+T0216,Pooja Rao,Magician,Jaipur,20200,4.8,2025-03-02 13:08:17
+T0217,Krish Nair,Singer,Jaipur,14300,4.2,09/02/2024 14:19
+T0218,Ishaan Desai,Stand-up Comedian,Mumbai,71200,4.8,2024-05-12 08:16:45
+T0219,Kavya Nair,Anchor,Jaipur,16000,4.8,2025-05-31 18:08:20
+T0220,Kabir Desai,Dancer,Chennai,6900,4.3,2024-12-27 12:33:36
+T0221,Kavya Mehta,Anchor,Kolkata,17800,3.5,2025-05-25 17:38:56
+T0222,Aarav Mehta,Anchor,Pune,26600,4.8,28/04/2025 19:57
+T0223,Ishaan Gupta,Anchor,Kolkata,24900,4.4,2025-02-14 17:51:33
+T0224,Kavya Sharma,Magician,Kolkata,14400,3.7,2024-10-19 17:35:14
+T0225,Nisha Gupta,Magician,Bengaluru,16400,4.3,2024-09-02 16:26:42
+T0226,Arjun Rao,Dancer,Jaipur,10100,3.8,2024-09-11 11:54:19
+T0227,Ishaan Sharma,Magician,Mumbai,10200,3.9,2024-04-16 12:49:03
+T0228,Dhruv Bose,Dancer,Pune,8000,4.4,2025-02-11 19:21:11
+T0229,Riya Desai,Magician,Hyderabad,11900,4.6,2024-06-24 14:11:56
+T0230,Diya Iyer,Photographer,Mumbai,37100,3.7,2024-10-17 20:45:07
+T0231,Aditya Patel,Live Band,Surat,51700,4.9,2024-10-24 09:29:21
+T0232,Yash Mehta,Live Band,Chennai,63400,4.1,2024-12-06 20:52:05
+T0233,Krish Bose,Live Band,Surat,48500,3.6,2025-01-22 13:04:10
+T0234,Kabir Bose,DJ,Surat,36700,4.4,2025-05-17 12:42:24
+T0235,Ananya Sharma,Stand-up Comedian,Surat,32700,4.5,2025-03-27 18:58:39
+T0236,Aarav Shah,Stand-up Comedian,Chennai,59100,3.8,2024-05-01 15:20:51
+T0237,Meera Bose,Photographer,Kolkata,11900,4.7,2024-08-13 17:11:58
+T0238,Nisha Mehta,Anchor,Pune,7600,4.7,2025-04-21 12:20:47
+T0239,Priya Verma,DJ,Kolkata,11700,3.5,2024-04-03 22:15:47
+T0240,Aditya Bose,Magician,Surat,10500,4.5,29/07/2024 12:40
+T0241,Priya Singh,Magician,Hyderabad,24300,4.5,2024-04-26 21:38:40
+T0242,Rohan Singh,Stand-up Comedian,Chennai,50600,4.8,2024-04-14 21:50:04
+T0243,Aditya Rao,Stand-up Comedian,Hyderabad,14800,3.2,12/12/2024 20:17
+T0244,Rohan Gupta,Singer,Delhi,14700,3.8,17/06/2024 11:05
+T0245,Meera Mehta,Live Band,Mumbai,124800,4.8,2024-07-10 16:59:51
+T0246,Kabir Shah,Magician,Ahmedabad,21800,3.4,16/10/2025 16:25
+T0247,Tanvi Reddy,Live Band,Pune,43500,4.7,2024-02-07 20:24:39
+T0248,Vivaan Kapoor,Stand-up Comedian,Surat,76200,3.3,2024-06-16 09:18:05
+T0249,Meera Sharma,Live Band,Surat,42900,3.2,2025-02-05 21:31:10
+T0250,Riya Gupta,Magician,Pune,7200,3.9,2025-08-15 22:53:20
+T0251,Ishaan Bose,Live Band,Pune,84900,4.5,2025-04-26 20:57:31
+T0252,Meera Nair,Dancer,Ahmedabad,24400,3.8,2024-01-30 17:30:42
+T0253,Yash Gupta,Anchor,Jaipur,18800,3.2,2025-03-20 18:06:02
+T0254,Aarav Singh,Anchor,Surat,25800,3.4,2025-07-02 12:52:54
+T0255,Rohan Desai,Singer,Pune,23500,4.5,2025-03-20 13:49:35
+T0256,Diya Verma,Magician,Mumbai,18900,4.0,2025-09-24 18:29:58
+T0257,Aditya Shah,Singer,Pune,39900,4.6,2024-03-24 09:32:18
+T0258,Yash Bose,Dancer,Bengaluru,26700,3.8,2025-01-23 09:33:01
+T0259,Riya Iyer,Dancer,Pune,14100,3.7,2025-08-19 20:38:40
+T0260,Dhruv Kapoor,Magician,Ahmedabad,17200,3.5,2024-12-10 11:30:49
+T0261,Diya Singh,Photographer,Jaipur,9500,4.9,2025-03-03 20:20:29
+T0262,Rohan Iyer,Stand-up Comedian,Kolkata,43000,4.5,2024-12-27 09:10:10
+T0263,Vivaan Patel,Live Band,Jaipur,80000,4.7,2025-08-29 18:31:51
+T0264,Kabir Joshi,Dancer,Jaipur,10200,4.6,2025-08-26 12:36:43
+T0265,Priya Nair,Magician,Bengaluru,15700,4.6,2024-08-02 12:43:55
+T0266,Ananya Verma,Singer,Mumbai,17300,4.4,17/08/2024 08:28
+T0267,Aditya Mehta,Live Band,Delhi,124600,4.2,2024-12-16 12:09:26
+T0268,Nisha Iyer,Photographer,Pune,37800,4.7,2024-08-14 09:45:12
+T0269,Yash Reddy,Stand-up Comedian,Ahmedabad,59200,3.5,2024-12-07 09:19:08
+T0270,Rohan Shah,Dancer,Surat,5700,4.1,2024-03-01 14:50:15
+T0271,Riya Nair,Magician,Delhi,7500,4.3,2025-06-23 11:28:09
+T0272,Riya Shah,Magician,Chennai,16400,4.4,2024-07-12 12:06:45
+T0273,Arjun Sharma,DJ,Delhi,41500,3.3,2025-01-28 21:47:51
+T0274,Riya Kapoor,Singer,Pune,41100,3.7,2024-10-25 12:15:26
+T0275,Ishaan Patel,Magician,Bengaluru,6800,4.3,2024-01-17 11:30:58
+T0276,Arjun Bose,Singer,Bengaluru,55900,3.3,2024-03-09 14:31:46
+T0277,Sneha Iyer,Magician,Jaipur,21300,4.0,2025-04-19 20:29:24
+T0278,Ishaan Verma,Photographer,Pune,26600,4.8,2025-09-24 22:32:07
+T0279,Vivaan Mehta,Live Band,Pune,51500,3.4,2024-04-23 14:39:13
+T0280,Rohan Sharma,Photographer,Ahmedabad,20500,4.2,2024-02-20 19:15:12
+T0281,Riya Iyer,DJ,Pune,23500,3.8,12/03/2024 13:47
+T0282,Rohan Singh,Singer,Hyderabad,17400,3.2,2024-09-13 20:27:00
+T0283,Krish Gupta,Live Band,Delhi,119000,4.3,2024-11-23 21:19:19
+T0284,Sneha Verma,Stand-up Comedian,Bengaluru,67300,4.9,2024-04-19 16:15:47
+T0285,Kabir Joshi,Dancer,Chennai,19800,3.6,2025-04-09 12:03:27
+T0286,Kabir Sharma,Stand-up Comedian,Pune,32100,4.4,2024-06-20 19:51:49
+T0287,Nisha Mehta,Anchor,Jaipur,20900,3.5,2024-04-24 16:16:33
+T0288,Diya Patel,DJ,Chennai,48800,4.7,2024-11-03 14:43:46
+T0289,Priya Kapoor,DJ,Surat,48300,4.7,2024-11-17 12:19:27
+T0290,Dhruv Patel,Photographer,Ahmedabad,16500,3.2,2025-08-21 13:10:19
+T0291,Meera Bose,Magician,Kolkata,21200,3.8,2025-01-09 08:50:04
+T0292,Krish Bose,Stand-up Comedian,Chennai,74000,4.6,2024-12-20 18:19:24
+T0293,Rohan Singh,Singer,Chennai,57100,4.0,21/08/2024 18:21
+T0294,Yash Kapoor,Dancer,Mumbai,21500,4.6,2024-02-28 09:29:30
+T0295,Sneha Shah,Singer,Jaipur,49600,3.7,2024-09-04 18:15:06
+T0296,Pooja Joshi,Anchor,Surat,27700,4.5,2024-01-13 10:51:43
+T0297,Kabir Nair,Magician,Pune,13800,3.8,2025-05-07 13:18:41
+T0298,Meera Kapoor,Anchor,Bengaluru,34500,4.6,2025-07-29 22:32:21
+T0299,Riya Patel,Photographer,Hyderabad,10400,4.1,2025-02-04 13:22:47
+T0300,Sneha Reddy,Photographer,Hyderabad,30900,3.3,2025-03-02 16:37:57
+T0301,Arjun Reddy,Singer,Ahmedabad,45100,4.9,06/03/2025 12:26
+T0302,Aditya Sharma,Photographer,Delhi,27600,3.4,2025-02-27 11:37:21
+T0303,Aditya Desai,Anchor,Bengaluru,12100,4.8,2024-09-24 10:23:25
+T0304,Sneha Bose,DJ,Bengaluru,48900,4.9,2024-03-24 17:28:54
+T0305,Yash Desai,Live Band,Hyderabad,98100,4.1,2025-08-16 15:36:48
+T0306,Arjun Shah,Magician,Delhi,11500,4.0,2025-08-08 13:10:31
+T0307,Kabir Mehta,Live Band,Ahmedabad,117900,4.2,2025-02-02 20:22:52
+T0308,Krish Mehta,DJ,Surat,37700,3.6,2024-05-16 15:18:25
+T0309,Krish Singh,Singer,Jaipur,15200,3.6,2025-02-03 17:05:36
+T0310,Riya Iyer,Magician,Jaipur,13000,3.2,2025-10-29 18:22:14
+T0311,Sneha Sharma,Singer,Bengaluru,35500,3.5,2024-06-26 13:26:30
+T0312,Yash Mehta,Photographer,Jaipur,39100,3.9,2025-01-17 20:38:33
+T0313,Vivaan Sharma,DJ,Surat,10100,4.7,2024-01-09 21:47:10
+T0314,Kabir Gupta,Singer,Bengaluru,22300,4.6,2024-11-11 15:19:55
+T0315,Arjun Singh,Magician,Pune,11800,4.4,10/05/2024 13:53
+T0316,Sneha Rao,Dancer,Ahmedabad,5400,3.2,2025-07-07 21:43:45
+T0317,Ishaan Bose,Photographer,Bengaluru,34100,4.2,09/03/2024 18:42
+T0318,Kavya Nair,DJ,Bengaluru,16200,4.6,2025-05-29 20:38:01
+T0319,Arjun Reddy,Anchor,Hyderabad,26900,3.9,2025-03-10 18:46:39
+T0320,Sneha Rao,Dancer,Delhi,21600,3.6,2025-10-27 13:37:32
+T0321,Kabir Kapoor,Singer,Ahmedabad,20600,4.3,2025-05-18 18:38:17
+T0322,Ishaan Kapoor,Singer,Jaipur,22700,3.6,2025-01-04 19:06:42
+T0323,Kavya Gupta,Live Band,Pune,121900,4.7,2024-05-09 13:26:28
+T0324,Riya Nair,Photographer,Ahmedabad,10100,3.9,2024-02-25 16:03:29
+T0325,Tanvi Verma,Dancer,Hyderabad,28000,3.5,03/12/2024 20:34
+T0326,Riya Bose,Photographer,Chennai,17500,3.6,2025-06-01 10:58:00
+T0327,Kavya Nair,DJ,Delhi,31500,4.3,10/10/2024 14:17
+T0328,Diya Mehta,Magician,Hyderabad,7800,4.0,2024-12-26 16:57:10
+T0329,Pooja Kapoor,Magician,Chennai,8600,4.4,2024-12-01 21:01:56
+T0330,Pooja Singh,Dancer,Surat,23400,4.7,2025-07-29 12:12:42
+T0331,Sneha Rao,Live Band,Pune,122000,4.1,2025-04-14 14:04:46
+T0332,Vivaan Gupta,Magician,Pune,16200,4.6,17/01/2024 22:37
+T0333,Rohan Sharma,Photographer,Hyderabad,29700,4.1,2025-03-30 17:44:41
+T0334,Pooja Singh,Photographer,Hyderabad,19300,4.9,2024-01-16 12:05:09
+T0335,Ananya Kapoor,Singer,Hyderabad,35200,4.2,2024-04-18 11:26:02
+T0336,Rohan Shah,Stand-up Comedian,Jaipur,15500,3.2,2024-05-19 22:54:57
+T0337,Kabir Shah,Anchor,Kolkata,24000,4.9,2024-04-12 20:58:36
+T0338,Aarav Sharma,Magician,Hyderabad,20600,4.0,2024-08-13 18:28:14
+T0339,Meera Shah,Live Band,Ahmedabad,91000,3.9,2025-01-19 15:40:06
+T0340,Yash Rao,Singer,Hyderabad,30800,4.1,2024-11-29 21:54:12
+T0341,Kavya Sharma,Stand-up Comedian,Mumbai,72700,3.7,2024-11-21 17:15:04
+T0342,Nisha Kapoor,Singer,Pune,46700,5.0,2024-10-04 16:31:47
+T0343,Sneha Desai,Singer,Pune,57500,4.9,2025-06-13 09:03:54
+T0344,Sneha Rao,Anchor,Bengaluru,9100,4.6,2025-08-26 22:26:08
+T0345,Riya Shah,Stand-up Comedian,Mumbai,76600,4.2,03/02/2024 12:00
+T0346,Kavya Singh,Live Band,Delhi,75600,4.3,19/11/2024 19:00
+T0347,Ananya Verma,Singer,Jaipur,10300,4.1,2024-08-02 14:28:58
+T0348,Priya Singh,Anchor,Surat,26700,3.7,2025-05-23 17:14:52
+T0349,Krish Joshi,Singer,Chennai,44300,3.4,2024-10-09 16:20:36
+T0350,Aarav Iyer,DJ,Ahmedabad,44300,3.4,2024-05-26 12:08:59
+T0351,Krish Patel,Live Band,Bengaluru,110800,4.3,02/01/2025 22:37
+T0352,Pooja Verma,Photographer,Mumbai,26700,3.7,2025-08-14 09:52:11
+T0353,Nisha Gupta,Stand-up Comedian,Ahmedabad,14800,3.6,2024-05-22 15:43:26
+T0354,Kabir Rao,Magician,Mumbai,19100,3.9,2025-10-09 19:33:36
+T0355,Pooja Joshi,DJ,Surat,23200,4.4,2024-01-18 21:30:35
+T0356,Riya Patel,Stand-up Comedian,Surat,47600,3.5,2025-10-30 16:12:26
+T0357,Kabir Reddy,Anchor,Chennai,26800,4.5,2025-04-03 20:24:15
+T0358,Nisha Patel,Singer,Delhi,38900,4.9,2024-12-22 16:20:07
+T0359,Ananya Nair,DJ,Jaipur,15100,3.9,2025-06-05 21:28:25
+T0360,Nisha Desai,Stand-up Comedian,Chennai,19400,5.0,19/05/2024 17:08
+T0361,Kavya Iyer,Anchor,Bengaluru,7900,4.9,27/06/2025 20:28
+T0362,Priya Nair,Dancer,Mumbai,12800,4.0,2024-08-02 15:33:30
+T0363,Kabir Reddy,Dancer,Chennai,13700,4.4,2025-04-28 13:21:48
+T0364,Sneha Nair,DJ,Hyderabad,22400,4.2,15/10/2024 12:44
+T0365,Kabir Iyer,Live Band,Ahmedabad,66500,3.8,2025-04-08 15:46:19
+T0366,Ananya Mehta,Live Band,Kolkata,113900,3.5,2025-06-28 19:26:41
+T0367,Krish Singh,Singer,Delhi,54300,3.9,2025-06-17 22:06:52
+T0368,Diya Patel,Magician,Ahmedabad,20600,4.2,2024-08-25 13:29:27
+T0369,Sneha Singh,Magician,Mumbai,21200,3.9,26/10/2025 21:54
+T0370,Arjun Verma,Anchor,Ahmedabad,22500,4.7,10/03/2024 14:20
+T0371,Yash Gupta,Stand-up Comedian,Kolkata,51900,3.3,2025-03-14 19:57:22
+T0372,Arjun Verma,Anchor,Ahmedabad,34000,4.2,2025-07-07 17:56:23
+T0373,Ananya Gupta,Photographer,Mumbai,36600,3.3,2024-12-13 15:54:33
+T0374,Ishaan Singh,Dancer,Ahmedabad,18200,4.2,2025-07-02 10:17:43
+T0375,Riya Gupta,Dancer,Delhi,20200,3.4,2025-01-21 18:24:49
+T0376,Kabir Bose,Magician,Jaipur,24000,4.1,13/09/2024 11:40
+T0377,Kabir Reddy,Photographer,Jaipur,25300,4.6,2025-07-27 16:06:36
+T0378,Pooja Verma,Anchor,Chennai,10000,3.5,2024-06-07 09:49:50
+T0379,Aarav Rao,Dancer,Ahmedabad,28000,4.1,2024-05-22 20:54:25
+T0380,Krish Bose,Anchor,Chennai,28500,4.8,2024-09-13 16:23:17
+T0381,Nisha Bose,Live Band,Kolkata,33400,3.5,2025-09-19 16:56:59
+T0382,Diya Reddy,DJ,Mumbai,27100,4.8,2024-02-22 11:01:12
+T0383,Ananya Kapoor,Dancer,Bengaluru,21600,4.1,17/03/2025 12:55
+T0384,Riya Joshi,Stand-up Comedian,Pune,59800,3.4,2025-03-29 19:27:41
+T0385,Kabir Rao,Anchor,Pune,10800,4.1,2024-03-02 16:26:58
+T0386,Vivaan Kapoor,Magician,Ahmedabad,14600,4.0,2024-11-01 18:33:52
+T0387,Diya Desai,Dancer,Mumbai,11900,3.5,2025-08-13 15:11:33
+T0388,Aditya Reddy,Live Band,Jaipur,76800,3.9,2024-08-06 11:15:01
+T0389,Priya Bose,Live Band,Mumbai,75800,4.0,15/04/2024 10:32
+T0390,Riya Rao,Anchor,Hyderabad,29000,4.3,2024-11-15 20:18:50
+T0391,Sneha Singh,Stand-up Comedian,Chennai,46900,4.3,2024-03-23 11:16:54
+T0392,Vivaan Gupta,Anchor,Mumbai,34100,4.9,2024-08-22 19:06:24
+T0393,Diya Rao,Magician,Bengaluru,19100,4.1,2024-05-27 13:19:04
+T0394,Priya Mehta,Singer,Pune,43000,4.3,2025-04-09 10:57:36
+T0395,Aditya Shah,DJ,Kolkata,10100,4.1,2024-11-15 14:46:49
+T0396,Aarav Verma,Singer,Mumbai,56500,4.8,2024-07-06 14:37:01
+T0397,Tanvi Patel,Stand-up Comedian,Chennai,44300,3.6,2024-12-09 22:52:46
+T0398,Sneha Reddy,Dancer,Surat,15200,4.9,2024-03-15 18:31:34
+T0399,Sneha Iyer,Photographer,Ahmedabad,37800,4.8,2024-05-31 08:55:11
+T0400,Diya Verma,Live Band,Ahmedabad,45000,4.2,2025-06-21 19:16:54

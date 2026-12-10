@@ -27,10 +27,11 @@ flowchart LR
 
 ## The data
 
-`data_generator/generate_data.py` creates about 1,500 clients, 400 talents, 8,000 bookings and 7,600 payments covering 2024–2025. Only the Python standard library is used.
+`data_generator/generate_data.py` creates 5,000 clients, 400 talents, 8,000 bookings and about 7,700 payments covering 2024–2025. Only the Python standard library is used.
 
 A few things are built in so the numbers behave like a real marketplace:
 - a small group of popular talents gets most of the bookings
+- most clients book once, a smaller group keeps coming back
 - November to February (wedding season) is busier and more expensive
 - around 12% of bookings are cancelled, with full or half refunds
 - some payments fail first and succeed on a retry
@@ -52,13 +53,37 @@ The raw files are also messy on purpose, because real exports usually are:
 data_generator/   script that creates the raw CSV files
 data/raw/         generated CSVs (the pipeline reads these from GitHub)
 notebooks/        01 bronze, 02 silver, 03 gold (PySpark, Fabric notebooks)
+local/            the same pipeline in DuckDB, runs on any PC for free
 pipeline/         how the Data Factory pipeline is set up
 sql/              analysis queries for the SQL analytics endpoint
 powerbi/          DAX measures and model relationships
 docs/screenshots/ screenshots of the running solution
 ```
 
-## How to run it
+## Run it locally (free, no Fabric account needed)
+
+The `local/` folder runs the same bronze → silver → gold steps with DuckDB and writes Parquet files into a local `lakehouse/` folder. It's handy for testing the logic before running it in Fabric, and it's how I check the numbers.
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate            # Mac/Linux: source .venv/bin/activate
+pip install -r local/requirements.txt
+python local/run_pipeline.py
+```
+
+It prints row counts per table, the data quality checks and the headline numbers:
+
+```
+  raw booking rows 8172, after dedupe 8000, rejected 32
+  unparsed timestamps: bookings 0, payments 0
+  gross value   INR    256,632,400
+  net value     INR    228,564,450
+  cancellation rate 12.6%   repeat client rate 56.2%
+```
+
+For the report, open **Power BI Desktop** (free), choose **Get data → Text/CSV**, load the five files from `lakehouse/gold/csv/`, then add the relationships and measures from [powerbi/measures.dax](powerbi/measures.dax).
+
+## Run it in Microsoft Fabric
 
 1. **Data** (optional, the CSVs are already in the repo):
    `python data_generator/generate_data.py`
@@ -93,4 +118,4 @@ docs/screenshots/ screenshots of the running solution
 
 ## Tech
 
-Microsoft Fabric (Lakehouse, Data Factory, Notebooks, SQL analytics endpoint) · PySpark · Delta Lake · T-SQL · Power BI · DAX · Python
+Microsoft Fabric (Lakehouse, Data Factory, Notebooks, SQL analytics endpoint) · PySpark · Delta Lake · DuckDB · T-SQL · Power BI · DAX · Python

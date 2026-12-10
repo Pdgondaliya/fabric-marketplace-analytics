@@ -5,3 +5,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.pbix.bak
+
+# local pipeline output (rebuild with: python local/run_pipeline.py)
+lakehouse/
